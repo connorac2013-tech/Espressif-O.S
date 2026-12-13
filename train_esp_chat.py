@@ -4,7 +4,7 @@ ESP Chat LM -- trains a ~14M-parameter byte-level LLaMA-style model on your PC's
 then exports it as int8 for the ESP32-P4 (fits in 32 MB PSRAM: ~15 MB weights).
 
 Stage 1 (pretrain):  TinyStories text (downloaded automatically) -> teaches English.
-Stage 2 (chat tune): guff_qa_dataset.jsonl in "Q: ... / A: ..." format -> teaches to answer.
+Stage 2 (chat tune): guff_qa_dataset.jsonl + ai_actions_dataset.jsonl in "Q: ... / A: ..." format -> teaches to answer.
 
 Usage:   python train_esp_chat.py [--pretrain-mb 200] [--pretrain-steps 6000] [--chat-steps 1500]
 Output:  esp_chat_14m.espl   (int8 weights for the P4)   +   esp_chat_14m.pt  (PyTorch checkpoint)
@@ -108,16 +108,20 @@ def fetch_stories(mb):
 
 def load_qa():
     seen, out = set(), []
-    p = os.path.join(HERE, "guff_qa_dataset.jsonl")
-    for line in open(p, encoding="utf-8"):
-        line = line.strip()
-        if not line: continue
-        j = json.loads(line)
-        q, a = j["prompt"].strip(), j["answer"].strip()
-        if q.lower().startswith("guff "): q = q[5:]
-        key = (q.lower(), a)
-        if key in seen: continue
-        seen.add(key); out.append((q, a))
+    for fn in ("guff_qa_dataset.jsonl", "ai_actions_dataset.jsonl"):   # Q&A about the OS + "do things" actions
+        p = os.path.join(HERE, fn)
+        if not os.path.exists(p):
+            print("  (missing %s - skipped)" % fn); continue
+        for line in open(p, encoding="utf-8"):
+            line = line.strip()
+            if not line: continue
+            j = json.loads(line)
+            q, a = j["prompt"].strip(), j["answer"].strip()
+            if q.lower().startswith("guff "): q = q[5:]
+            if len(q.encode()) > 96: continue                      # the board truncates prompts at 96 bytes
+            key = (q.lower(), a)
+            if key in seen: continue
+            seen.add(key); out.append((q, a))
     return out
 
 
@@ -198,7 +202,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--pretrain-mb", type=int, default=200)
     ap.add_argument("--pretrain-steps", type=int, default=6000)
-    ap.add_argument("--chat-steps", type=int, default=1500)
+    ap.add_argument("--chat-steps", type=int, default=3000)
     ap.add_argument("--batch", type=int, default=32)
     a = ap.parse_args()
     dev = "cuda" if torch.cuda.is_available() else "cpu"

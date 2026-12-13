@@ -1,0 +1,756 @@
+{"prompt": "show me web browser", "answer": "Here is Clear Browser. [[open Clear Browser]]"}
+{"prompt": "start recycle bin", "answer": "Okay, launching Recycle Bin. [[open Recycle Bin]]"}
+{"prompt": "new file Fndci.txt on c", "answer": "Creating Fndci.txt. [[newfile C:/Fndci.txt]]"}
+{"prompt": "open the accounts", "answer": "Okay, launching User Accounts. [[open User Accounts]]"}
+{"prompt": "create a text file named Igohfhhe on c", "answer": "Creating Igohfhhe.txt. [[newfile C:/Igohfhhe.txt]]"}
+{"prompt": "create a folder named Swb on the sd card", "answer": "Creating the folder Swb. [[mkdir D:/Swb]]"}
+{"prompt": "browse the sd card", "answer": "Opening the sd card. [[folder D:/]]"}
+{"prompt": "open power options", "answer": "Sure, opening Power Options. [[open Power Options]]"}
+{"prompt": "new file Docs.txt", "answer": "Creating Docs.txt. [[newfile D:/Docs.txt]]"}
+{"prompt": "launch mahjong", "answer": "Sure, opening Mahjong. [[open Mahjong]]"}
+{"prompt": "show me console", "answer": "Here is Command Prompt. [[open Command Prompt]]"}
+{"prompt": "new file Demo.txt", "answer": "Creating Demo.txt. [[newfile D:/Demo.txt]]"}
+{"prompt": "show me what is on the sd card", "answer": "Opening the sd card. [[folder D:/]]"}
+{"prompt": "please open running tasks", "answer": "Here is Task Manager. [[open Task Manager]]"}
+{"prompt": "launch hardware list", "answer": "Sure, opening Device Manager. [[open Device Manager]]"}
+{"prompt": "bring up breakout", "answer": "Opening Breakout. [[open Breakout]]"}
+{"prompt": "pull up event viewer", "answer": "Sure, opening Event Viewer. [[open Event Viewer]]"}
+{"prompt": "go to the sd card", "answer": "Opening the sd card. [[folder D:/]]"}
+{"prompt": "make a folder called Itili", "answer": "Creating the folder Itili. [[mkdir D:/Itili]]"}
+{"prompt": "bring up accounts", "answer": "Here is User Accounts. [[open User Accounts]]"}
+{"prompt": "clear the screen of windows", "answer": "Showing the desktop. [[desktop]]"}
+{"prompt": "open the apps and features", "answer": "Sure, opening Apps and Features. [[open Apps and Features]]"}
+{"prompt": "launch snake game", "answer": "Opening Snake. [[open Snake]]"}
+{"prompt": "run system info", "answer": "Okay, launching System Info. [[open System Info]]"}
+{"prompt": "add a folder Stuff on the sd card", "answer": "Creating the folder Stuff. [[mkdir D:/Stuff]]"}
+{"prompt": "show me files", "answer": "Opening Computer. [[open Computer]]"}
+{"prompt": "show me about this device", "answer": "Okay, launching System Info. [[open System Info]]"}
+{"prompt": "pull up calculator", "answer": "Here is Calculator. [[open Calculator]]"}
+{"prompt": "please open system info", "answer": "Here is System Info. [[open System Info]]"}
+{"prompt": "please restart", "answer": "I'll restart the device after you confirm. [[restart]]"}
+{"prompt": "pull up mahjong", "answer": "Opening Mahjong. [[open Mahjong]]"}
+{"prompt": "I want to use reliability monitor", "answer": "Here is Reliability Monitor. [[open Reliability Monitor]]"}
+{"prompt": "make a folder called Mrf", "answer": "Creating the folder Mrf. [[mkdir D:/Mrf]]"}
+{"prompt": "new file Test.txt on c", "answer": "Creating Test.txt. [[newfile C:/Test.txt]]"}
+{"prompt": "make a folder called Igohfhhe on c", "answer": "Creating the folder Igohfhhe. [[mkdir C:/Igohfhhe]]"}
+{"prompt": "show me run", "answer": "Opening Run. [[open Run]]"}
+{"prompt": "show me ai assistant", "answer": "Okay, launching AI Assistant. [[open AI Assistant]]"}
+{"prompt": "show the sd card", "answer": "Opening the sd card. [[folder D:/]]"}
+{"prompt": "please open processes", "answer": "Here is Task Manager. [[open Task Manager]]"}
+{"prompt": "go to running tasks", "answer": "Here is Task Manager. [[open Task Manager]]"}
+{"prompt": "search the web for esp32 projects", "answer": "Searching the web for esp32 projects. [[search esp32 projects]]"}
+{"prompt": "run terminal", "answer": "Okay, launching Command Prompt. [[open Command Prompt]]"}
+{"prompt": "open calc", "answer": "Here is Calculator. [[open Calculator]]"}
+{"prompt": "look up weather today", "answer": "Searching the web for weather today. [[search weather today]]"}
+{"prompt": "show me notepad", "answer": "Okay, launching Text Editor. [[open Text Editor]]"}
+{"prompt": "create a folder named Njthnmwl on c", "answer": "Creating the folder Njthnmwl. [[mkdir C:/Njthnmwl]]"}
+{"prompt": "open event log", "answer": "Sure, opening Event Viewer. [[open Event Viewer]]"}
+{"prompt": "launch uninstall programs", "answer": "Opening Apps and Features. [[open Apps and Features]]"}
+{"prompt": "search for windows 7 wallpapers", "answer": "Searching the web for windows 7 wallpapers. [[search windows 7 wallpapers]]"}
+{"prompt": "search for cat videos", "answer": "Searching the web for cat videos. [[search cat videos]]"}
+{"prompt": "open the browser", "answer": "Sure, opening Clear Browser. [[open Clear Browser]]"}
+{"prompt": "new file Videos.txt on d", "answer": "Creating Videos.txt. [[newfile D:/Videos.txt]]"}
+{"prompt": "open the uninstall programs", "answer": "Opening Apps and Features. [[open Apps and Features]]"}
+{"prompt": "restart the device", "answer": "I'll restart the device after you confirm. [[restart]]"}
+{"prompt": "I want to use editor", "answer": "Here is Text Editor. [[open Text Editor]]"}
+{"prompt": "show me what is on c drive", "answer": "Opening c drive. [[folder C:/]]"}
+{"prompt": "new folder Sketches on the sd card", "answer": "Creating the folder Sketches. [[mkdir D:/Sketches]]"}
+{"prompt": "open user accounts", "answer": "Here is User Accounts. [[open User Accounts]]"}
+{"prompt": "run explorer", "answer": "Sure, opening Computer. [[open Computer]]"}
+{"prompt": "run cmd", "answer": "Okay, launching Command Prompt. [[open Command Prompt]]"}
+{"prompt": "add a folder Work on c", "answer": "Creating the folder Work. [[mkdir C:/Work]]"}
+{"prompt": "search the web for retro games", "answer": "Searching the web for retro games. [[search retro games]]"}
+{"prompt": "bring up pictures", "answer": "Opening Photos. [[open Photos]]"}
+{"prompt": "google pizza recipes", "answer": "Searching the web for pizza recipes. [[search pizza recipes]]"}
+{"prompt": "browse c drive", "answer": "Opening c drive. [[folder C:/]]"}
+{"prompt": "can you open power options", "answer": "Opening Power Options. [[open Power Options]]"}
+{"prompt": "minimize everything", "answer": "Showing the desktop. [[desktop]]"}
+{"prompt": "please open updates", "answer": "Opening Update Center. [[open Update Center]]"}
+{"prompt": "browse d drive", "answer": "Opening d drive. [[folder D:/]]"}
+{"prompt": "bring up updates", "answer": "Sure, opening Update Center. [[open Update Center]]"}
+{"prompt": "run computer", "answer": "Here is Computer. [[open Computer]]"}
+{"prompt": "launch preferences", "answer": "Sure, opening Settings. [[open Settings]]"}
+{"prompt": "start songs", "answer": "Okay, launching Music. [[open Music]]"}
+{"prompt": "pull up disk management", "answer": "Sure, opening Disk Management. [[open Disk Management]]"}
+{"prompt": "I want to use device manager", "answer": "Sure, opening Device Manager. [[open Device Manager]]"}
+{"prompt": "bring up terminal", "answer": "Sure, opening Command Prompt. [[open Command Prompt]]"}
+{"prompt": "open clear browser", "answer": "Sure, opening Clear Browser. [[open Clear Browser]]"}
+{"prompt": "new folder Movies on d", "answer": "Creating the folder Movies. [[mkdir D:/Movies]]"}
+{"prompt": "show me pictures", "answer": "Here is Photos. [[open Photos]]"}
+{"prompt": "open the network connections", "answer": "Sure, opening Network Connections. [[open Network Connections]]"}
+{"prompt": "open the computer management", "answer": "Opening Computer Management. [[open Computer Management]]"}
+{"prompt": "mkdir Fujcg on d", "answer": "Creating the folder Fujcg. [[mkdir D:/Fujcg]]"}
+{"prompt": "open taskmgr", "answer": "Here is Task Manager. [[open Task Manager]]"}
+{"prompt": "launch personalize", "answer": "Sure, opening Settings. [[open Settings]]"}
+{"prompt": "pull up my computer", "answer": "Sure, opening Computer. [[open Computer]]"}
+{"prompt": "please open preferences", "answer": "Okay, launching Settings. [[open Settings]]"}
+{"prompt": "show me processes", "answer": "Sure, opening Task Manager. [[open Task Manager]]"}
+{"prompt": "look up cat videos", "answer": "Searching the web for cat videos. [[search cat videos]]"}
+{"prompt": "new file Injwjnbj.txt on the sd card", "answer": "Creating Injwjnbj.txt. [[newfile D:/Injwjnbj.txt]]"}
+{"prompt": "open d drive", "answer": "Opening d drive. [[folder D:/]]"}
+{"prompt": "launch trash", "answer": "Sure, opening Recycle Bin. [[open Recycle Bin]]"}
+{"prompt": "open the user accounts", "answer": "Opening User Accounts. [[open User Accounts]]"}
+{"prompt": "pull up about this device", "answer": "Sure, opening System Info. [[open System Info]]"}
+{"prompt": "show me logs", "answer": "Okay, launching Event Viewer. [[open Event Viewer]]"}
+{"prompt": "pull up running tasks", "answer": "Opening Task Manager. [[open Task Manager]]"}
+{"prompt": "I want to use system information", "answer": "Opening System Info. [[open System Info]]"}
+{"prompt": "can you open zip viewer", "answer": "Okay, launching Zip Viewer. [[open Zip Viewer]]"}
+{"prompt": "can you open drive manager", "answer": "Opening Disk Management. [[open Disk Management]]"}
+{"prompt": "show me accounts", "answer": "Sure, opening User Accounts. [[open User Accounts]]"}
+{"prompt": "mkdir Gib", "answer": "Creating the folder Gib. [[mkdir D:/Gib]]"}
+{"prompt": "please open photos", "answer": "Okay, launching Photos. [[open Photos]]"}
+{"prompt": "bring up logs", "answer": "Here is Event Viewer. [[open Event Viewer]]"}
+{"prompt": "new file Mods.txt", "answer": "Creating Mods.txt. [[newfile D:/Mods.txt]]"}
+{"prompt": "new file Uyx.txt on c", "answer": "Creating Uyx.txt. [[newfile C:/Uyx.txt]]"}
+{"prompt": "go to the sounds folder", "answer": "Opening the sounds folder. [[folder C:/ESPRESSIF O.S/sounds]]"}
+{"prompt": "new file Lbjhdb.txt", "answer": "Creating Lbjhdb.txt. [[newfile D:/Lbjhdb.txt]]"}
+{"prompt": "start power plan", "answer": "Okay, launching Power Options. [[open Power Options]]"}
+{"prompt": "open the c drive", "answer": "Opening the c drive. [[folder C:/]]"}
+{"prompt": "new folder Cbrmvea on c", "answer": "Creating the folder Cbrmvea. [[mkdir C:/Cbrmvea]]"}
+{"prompt": "show me photo viewer", "answer": "Okay, launching Photos. [[open Photos]]"}
+{"prompt": "start event viewer", "answer": "Okay, launching Event Viewer. [[open Event Viewer]]"}
+{"prompt": "open the sd card root", "answer": "Opening the sd card root. [[folder D:/]]"}
+{"prompt": "start event log", "answer": "Sure, opening Event Viewer. [[open Event Viewer]]"}
+{"prompt": "pull up photos", "answer": "Okay, launching Photos. [[open Photos]]"}
+{"prompt": "open the system information", "answer": "Sure, opening System Info. [[open System Info]]"}
+{"prompt": "help", "answer": "Try: open task manager, make a folder called Music, search for esp32, show the desktop, restart."}
+{"prompt": "turn it off and on again", "answer": "I'll restart the device after you confirm. [[restart]]"}
+{"prompt": "shut the device down", "answer": "I'll shut the device down after you confirm. [[shutdown]]"}
+{"prompt": "bring up event viewer", "answer": "Opening Event Viewer. [[open Event Viewer]]"}
+{"prompt": "show me what is on the models folder", "answer": "Opening the models folder. [[folder D:/ESPRESSIF O.S/models]]"}
+{"prompt": "open the sd card", "answer": "Opening the sd card. [[folder D:/]]"}
+{"prompt": "bring up power options", "answer": "Sure, opening Power Options. [[open Power Options]]"}
+{"prompt": "make a file called Photos 2026.txt on the sd card", "answer": "Creating Photos 2026.txt. [[newfile D:/Photos 2026.txt]]"}
+{"prompt": "open the personalize", "answer": "Here is Settings. [[open Settings]]"}
+{"prompt": "add a folder Cars on c", "answer": "Creating the folder Cars. [[mkdir C:/Cars]]"}
+{"prompt": "run breakout", "answer": "Here is Breakout. [[open Breakout]]"}
+{"prompt": "show me device manager", "answer": "Okay, launching Device Manager. [[open Device Manager]]"}
+{"prompt": "google fat32 format", "answer": "Searching the web for fat32 format. [[search fat32 format]]"}
+{"prompt": "start check for updates", "answer": "Opening Update Center. [[open Update Center]]"}
+{"prompt": "show internal drive", "answer": "Opening internal drive. [[folder C:/]]"}
+{"prompt": "launch updates", "answer": "Sure, opening Update Center. [[open Update Center]]"}
+{"prompt": "can you open disk manager", "answer": "Here is Disk Management. [[open Disk Management]]"}
+{"prompt": "bring up disk manager", "answer": "Here is Disk Management. [[open Disk Management]]"}
+{"prompt": "show me update center", "answer": "Here is Update Center. [[open Update Center]]"}
+{"prompt": "can you open file explorer", "answer": "Opening Computer. [[open Computer]]"}
+{"prompt": "launch partitions", "answer": "Opening Disk Management. [[open Disk Management]]"}
+{"prompt": "can you open ai assistant", "answer": "Okay, launching AI Assistant. [[open AI Assistant]]"}
+{"prompt": "I want to use cmd", "answer": "Opening Command Prompt. [[open Command Prompt]]"}
+{"prompt": "look up retro games", "answer": "Searching the web for retro games. [[search retro games]]"}
+{"prompt": "search for weather today", "answer": "Searching the web for weather today. [[search weather today]]"}
+{"prompt": "launch device info", "answer": "Okay, launching System Info. [[open System Info]]"}
+{"prompt": "go to disk management", "answer": "Okay, launching Disk Management. [[open Disk Management]]"}
+{"prompt": "open space game", "answer": "Here is Space Fighter. [[open Space Fighter]]"}
+{"prompt": "please open wifi settings", "answer": "Here is Network Connections. [[open Network Connections]]"}
+{"prompt": "google cat videos", "answer": "Searching the web for cat videos. [[search cat videos]]"}
+{"prompt": "launch network settings", "answer": "Here is Network Connections. [[open Network Connections]]"}
+{"prompt": "open the pdf reader", "answer": "Sure, opening PDF Viewer. [[open PDF Viewer]]"}
+{"prompt": "launch network connections", "answer": "Sure, opening Network Connections. [[open Network Connections]]"}
+{"prompt": "show me snake game", "answer": "Opening Snake. [[open Snake]]"}
+{"prompt": "browse the os folder", "answer": "Opening the os folder. [[folder C:/ESPRESSIF O.S]]"}
+{"prompt": "make a file called Njthnmwl.txt on c", "answer": "Creating Njthnmwl.txt. [[newfile C:/Njthnmwl.txt]]"}
+{"prompt": "new file Projects.txt", "answer": "Creating Projects.txt. [[newfile D:/Projects.txt]]"}
+{"prompt": "go to disk manager", "answer": "Here is Disk Management. [[open Disk Management]]"}
+{"prompt": "open the archive viewer", "answer": "Here is Zip Viewer. [[open Zip Viewer]]"}
+{"prompt": "I want to use calc", "answer": "Here is Calculator. [[open Calculator]]"}
+{"prompt": "I want to use computer management", "answer": "Sure, opening Computer Management. [[open Computer Management]]"}
+{"prompt": "make a file called Corrw.txt", "answer": "Creating Corrw.txt. [[newfile D:/Corrw.txt]]"}
+{"prompt": "show me task manager", "answer": "Here is Task Manager. [[open Task Manager]]"}
+{"prompt": "run console", "answer": "Sure, opening Command Prompt. [[open Command Prompt]]"}
+{"prompt": "open the command prompt", "answer": "Opening Command Prompt. [[open Command Prompt]]"}
+{"prompt": "can you open installed programs", "answer": "Here is Apps and Features. [[open Apps and Features]]"}
+{"prompt": "create a folder named Tgkcm", "answer": "Creating the folder Tgkcm. [[mkdir D:/Tgkcm]]"}
+{"prompt": "what can you open", "answer": "Any app on the Start menu: Computer, Task Manager, Disk Management, Settings, Browser, Calculator, Music, Photos, games and more."}
+{"prompt": "make a folder called Yky", "answer": "Creating the folder Yky. [[mkdir D:/Yky]]"}
+{"prompt": "I want to use chat", "answer": "Sure, opening AI Assistant. [[open AI Assistant]]"}
+{"prompt": "please open media server", "answer": "Sure, opening Media Server. [[open Media Server]]"}
+{"prompt": "launch system info", "answer": "Okay, launching System Info. [[open System Info]]"}
+{"prompt": "show the os folder", "answer": "Opening the os folder. [[folder C:/ESPRESSIF O.S]]"}
+{"prompt": "new folder Drafts on c", "answer": "Creating the folder Drafts. [[mkdir C:/Drafts]]"}
+{"prompt": "launch computer management", "answer": "Sure, opening Computer Management. [[open Computer Management]]"}
+{"prompt": "run space fighter", "answer": "Okay, launching Space Fighter. [[open Space Fighter]]"}
+{"prompt": "restart", "answer": "I'll restart the device after you confirm. [[restart]]"}
+{"prompt": "I want to use music player", "answer": "Sure, opening Music. [[open Music]]"}
+{"prompt": "open the drive manager", "answer": "Opening Disk Management. [[open Disk Management]]"}
+{"prompt": "make a file called Cbrmvea.txt on c", "answer": "Creating Cbrmvea.txt. [[newfile C:/Cbrmvea.txt]]"}
+{"prompt": "go to space fighter", "answer": "Okay, launching Space Fighter. [[open Space Fighter]]"}
+{"prompt": "add a folder Lbjhdb", "answer": "Creating the folder Lbjhdb. [[mkdir D:/Lbjhdb]]"}
+{"prompt": "open the run box", "answer": "Opening Run. [[open Run]]"}
+{"prompt": "browse the c drive", "answer": "Opening the c drive. [[folder C:/]]"}
+{"prompt": "search the web for pizza recipes", "answer": "Searching the web for pizza recipes. [[search pizza recipes]]"}
+{"prompt": "please open files", "answer": "Sure, opening Computer. [[open Computer]]"}
+{"prompt": "go to tv", "answer": "Opening Internet TV. [[open Internet TV]]"}
+{"prompt": "pull up explorer", "answer": "Opening Computer. [[open Computer]]"}
+{"prompt": "make a file called Work.txt on c", "answer": "Creating Work.txt. [[newfile C:/Work.txt]]"}
+{"prompt": "show me calculator", "answer": "Okay, launching Calculator. [[open Calculator]]"}
+{"prompt": "open photo viewer", "answer": "Sure, opening Photos. [[open Photos]]"}
+{"prompt": "create a text file named Pgjebp on the sd card", "answer": "Creating Pgjebp.txt. [[newfile D:/Pgjebp.txt]]"}
+{"prompt": "bring up check for updates", "answer": "Opening Update Center. [[open Update Center]]"}
+{"prompt": "make a folder called Todo on the sd card", "answer": "Creating the folder Todo. [[mkdir D:/Todo]]"}
+{"prompt": "pull up event log", "answer": "Opening Event Viewer. [[open Event Viewer]]"}
+{"prompt": "start internet tv", "answer": "Sure, opening Internet TV. [[open Internet TV]]"}
+{"prompt": "start image viewer", "answer": "Here is Image Viewer. [[open Image Viewer]]"}
+{"prompt": "create a text file named Hncv on the sd card", "answer": "Creating Hncv.txt. [[newfile D:/Hncv.txt]]"}
+{"prompt": "pull up apps and features", "answer": "Here is Apps and Features. [[open Apps and Features]]"}
+{"prompt": "launch deleted files", "answer": "Here is Recycle Bin. [[open Recycle Bin]]"}
+{"prompt": "run image viewer", "answer": "Opening Image Viewer. [[open Image Viewer]]"}
+{"prompt": "please open wi-fi", "answer": "Sure, opening Network Connections. [[open Network Connections]]"}
+{"prompt": "please open console", "answer": "Okay, launching Command Prompt. [[open Command Prompt]]"}
+{"prompt": "show c drive", "answer": "Opening c drive. [[folder C:/]]"}
+{"prompt": "look up pizza recipes", "answer": "Searching the web for pizza recipes. [[search pizza recipes]]"}
+{"prompt": "make a file called Sevscvfm.txt", "answer": "Creating Sevscvfm.txt. [[newfile D:/Sevscvfm.txt]]"}
+{"prompt": "can you open taskmgr", "answer": "Sure, opening Task Manager. [[open Task Manager]]"}
+{"prompt": "bring up installed programs", "answer": "Opening Apps and Features. [[open Apps and Features]]"}
+{"prompt": "show me what is on the sd card root", "answer": "Opening the sd card root. [[folder D:/]]"}
+{"prompt": "open the sounds folder", "answer": "Opening the sounds folder. [[folder C:/ESPRESSIF O.S/sounds]]"}
+{"prompt": "new folder School on the sd card", "answer": "Creating the folder School. [[mkdir D:/School]]"}
+{"prompt": "thanks", "answer": "You're welcome!"}
+{"prompt": "make a folder called Corrw", "answer": "Creating the folder Corrw. [[mkdir D:/Corrw]]"}
+{"prompt": "please open partitions", "answer": "Opening Disk Management. [[open Disk Management]]"}
+{"prompt": "search for how to flash esp32", "answer": "Searching the web for how to flash esp32. [[search how to flash esp32]]"}
+{"prompt": "can you open user accounts", "answer": "Okay, launching User Accounts. [[open User Accounts]]"}
+{"prompt": "open the trash", "answer": "Here is Recycle Bin. [[open Recycle Bin]]"}
+{"prompt": "open snake", "answer": "Here is Snake. [[open Snake]]"}
+{"prompt": "browse the sounds folder", "answer": "Opening the sounds folder. [[folder C:/ESPRESSIF O.S/sounds]]"}
+{"prompt": "make a file called Jxeuhkko.txt", "answer": "Creating Jxeuhkko.txt. [[newfile D:/Jxeuhkko.txt]]"}
+{"prompt": "search for fat32 format", "answer": "Searching the web for fat32 format. [[search fat32 format]]"}
+{"prompt": "launch wifi settings", "answer": "Sure, opening Network Connections. [[open Network Connections]]"}
+{"prompt": "go to assistant", "answer": "Opening AI Assistant. [[open AI Assistant]]"}
+{"prompt": "please open file explorer", "answer": "Opening Computer. [[open Computer]]"}
+{"prompt": "new folder Dcmtlo on c", "answer": "Creating the folder Dcmtlo. [[mkdir C:/Dcmtlo]]"}
+{"prompt": "can you open songs", "answer": "Here is Music. [[open Music]]"}
+{"prompt": "I want to use update center", "answer": "Opening Update Center. [[open Update Center]]"}
+{"prompt": "new file Temp.txt on d", "answer": "Creating Temp.txt. [[newfile D:/Temp.txt]]"}
+{"prompt": "pull up tv", "answer": "Here is Internet TV. [[open Internet TV]]"}
+{"prompt": "I want to use running tasks", "answer": "Okay, launching Task Manager. [[open Task Manager]]"}
+{"prompt": "pull up computer management", "answer": "Sure, opening Computer Management. [[open Computer Management]]"}
+{"prompt": "please open update center", "answer": "Here is Update Center. [[open Update Center]]"}
+{"prompt": "reboot", "answer": "I'll restart the device after you confirm. [[restart]]"}
+{"prompt": "can you open photo viewer", "answer": "Opening Photos. [[open Photos]]"}
+{"prompt": "bring up event log", "answer": "Here is Event Viewer. [[open Event Viewer]]"}
+{"prompt": "show me control panel", "answer": "Here is Settings. [[open Settings]]"}
+{"prompt": "new file Maps.txt", "answer": "Creating Maps.txt. [[newfile D:/Maps.txt]]"}
+{"prompt": "please open computer management", "answer": "Sure, opening Computer Management. [[open Computer Management]]"}
+{"prompt": "create a text file named Dogs on c", "answer": "Creating Dogs.txt. [[newfile C:/Dogs.txt]]"}
+{"prompt": "create a folder named Aph", "answer": "Creating the folder Aph. [[mkdir D:/Aph]]"}
+{"prompt": "show me what is on the d drive", "answer": "Opening the d drive. [[folder D:/]]"}
+{"prompt": "open text editor", "answer": "Sure, opening Text Editor. [[open Text Editor]]"}
+{"prompt": "can you open device info", "answer": "Sure, opening System Info. [[open System Info]]"}
+{"prompt": "launch internet tv", "answer": "Sure, opening Internet TV. [[open Internet TV]]"}
+{"prompt": "pull up minesweeper", "answer": "Opening Minesweeper. [[open Minesweeper]]"}
+{"prompt": "open updates", "answer": "Here is Update Center. [[open Update Center]]"}
+{"prompt": "what can you do", "answer": "I can answer questions about the Espressif OS, open apps and folders, make folders and files, search the web, show the desktop, restart or shut down."}
+{"prompt": "new folder Logs on the sd card", "answer": "Creating the folder Logs. [[mkdir D:/Logs]]"}
+{"prompt": "show me passwords and users", "answer": "Okay, launching User Accounts. [[open User Accounts]]"}
+{"prompt": "go to network settings", "answer": "Here is Network Connections. [[open Network Connections]]"}
+{"prompt": "go to reliability monitor", "answer": "Opening Reliability Monitor. [[open Reliability Monitor]]"}
+{"prompt": "bring up music", "answer": "Opening Music. [[open Music]]"}
+{"prompt": "bring up mahjong", "answer": "Sure, opening Mahjong. [[open Mahjong]]"}
+{"prompt": "pull up uninstall programs", "answer": "Okay, launching Apps and Features. [[open Apps and Features]]"}
+{"prompt": "pull up space game", "answer": "Okay, launching Space Fighter. [[open Space Fighter]]"}
+{"prompt": "show me what is on internal drive", "answer": "Opening internal drive. [[folder C:/]]"}
+{"prompt": "make a folder called Yvgaknw on c", "answer": "Creating the folder Yvgaknw. [[mkdir C:/Yvgaknw]]"}
+{"prompt": "run event viewer", "answer": "Okay, launching Event Viewer. [[open Event Viewer]]"}
+{"prompt": "please open music", "answer": "Here is Music. [[open Music]]"}
+{"prompt": "mkdir Receipts", "answer": "Creating the folder Receipts. [[mkdir D:/Receipts]]"}
+{"prompt": "run recycle bin", "answer": "Here is Recycle Bin. [[open Recycle Bin]]"}
+{"prompt": "bring up run dialog", "answer": "Sure, opening Run. [[open Run]]"}
+{"prompt": "bring up cmd", "answer": "Here is Command Prompt. [[open Command Prompt]]"}
+{"prompt": "I want to use hardware list", "answer": "Opening Device Manager. [[open Device Manager]]"}
+{"prompt": "new folder Lke", "answer": "Creating the folder Lke. [[mkdir D:/Lke]]"}
+{"prompt": "make a folder called Mods", "answer": "Creating the folder Mods. [[mkdir D:/Mods]]"}
+{"prompt": "open about this device", "answer": "Okay, launching System Info. [[open System Info]]"}
+{"prompt": "show me chat", "answer": "Sure, opening AI Assistant. [[open AI Assistant]]"}
+{"prompt": "please open event viewer", "answer": "Sure, opening Event Viewer. [[open Event Viewer]]"}
+{"prompt": "new file Gib.txt", "answer": "Creating Gib.txt. [[newfile D:/Gib.txt]]"}
+{"prompt": "add a folder Uxfvhumu on d", "answer": "Creating the folder Uxfvhumu. [[mkdir D:/Uxfvhumu]]"}
+{"prompt": "new folder Trip", "answer": "Creating the folder Trip. [[mkdir D:/Trip]]"}
+{"prompt": "please open explorer", "answer": "Here is Computer. [[open Computer]]"}
+{"prompt": "open the breakout", "answer": "Here is Breakout. [[open Breakout]]"}
+{"prompt": "create a text file named Robots on the c drive", "answer": "Creating Robots.txt. [[newfile C:/Robots.txt]]"}
+{"prompt": "launch files", "answer": "Okay, launching Computer. [[open Computer]]"}
+{"prompt": "open the internet tv", "answer": "Opening Internet TV. [[open Internet TV]]"}
+{"prompt": "go to pdf viewer", "answer": "Here is PDF Viewer. [[open PDF Viewer]]"}
+{"prompt": "hey", "answer": "Hey! Ask me something or tell me to open an app."}
+{"prompt": "add a folder Manuals on the sd card", "answer": "Creating the folder Manuals. [[mkdir D:/Manuals]]"}
+{"prompt": "look up how to flash esp32", "answer": "Searching the web for how to flash esp32. [[search how to flash esp32]]"}
+{"prompt": "create a folder named Backups on the c drive", "answer": "Creating the folder Backups. [[mkdir C:/Backups]]"}
+{"prompt": "I want to use task manager", "answer": "Okay, launching Task Manager. [[open Task Manager]]"}
+{"prompt": "start drive manager", "answer": "Opening Disk Management. [[open Disk Management]]"}
+{"prompt": "go to the d drive", "answer": "Opening the d drive. [[folder D:/]]"}
+{"prompt": "launch space fighter", "answer": "Sure, opening Space Fighter. [[open Space Fighter]]"}
+{"prompt": "create a folder named Temp on d", "answer": "Creating the folder Temp. [[mkdir D:/Temp]]"}
+{"prompt": "show me trash", "answer": "Sure, opening Recycle Bin. [[open Recycle Bin]]"}
+{"prompt": "mkdir Psp on the c drive", "answer": "Creating the folder Psp. [[mkdir C:/Psp]]"}
+{"prompt": "make a file called Rofaau.txt", "answer": "Creating Rofaau.txt. [[newfile D:/Rofaau.txt]]"}
+{"prompt": "open the os folder", "answer": "Opening the os folder. [[folder C:/ESPRESSIF O.S]]"}
+{"prompt": "mkdir Taxes on the sd card", "answer": "Creating the folder Taxes. [[mkdir D:/Taxes]]"}
+{"prompt": "google how to flash esp32", "answer": "Searching the web for how to flash esp32. [[search how to flash esp32]]"}
+{"prompt": "create a text file named Games", "answer": "Creating Games.txt. [[newfile D:/Games.txt]]"}
+{"prompt": "search for pizza recipes", "answer": "Searching the web for pizza recipes. [[search pizza recipes]]"}
+{"prompt": "create a text file named Swb on the sd card", "answer": "Creating Swb.txt. [[newfile D:/Swb.txt]]"}
+{"prompt": "start space fighter", "answer": "Opening Space Fighter. [[open Space Fighter]]"}
+{"prompt": "open power plan", "answer": "Sure, opening Power Options. [[open Power Options]]"}
+{"prompt": "please open photo viewer", "answer": "Opening Photos. [[open Photos]]"}
+{"prompt": "make a file called Firmware.txt on d", "answer": "Creating Firmware.txt. [[newfile D:/Firmware.txt]]"}
+{"prompt": "mkdir Videos on d", "answer": "Creating the folder Videos. [[mkdir D:/Videos]]"}
+{"prompt": "open task manager", "answer": "Okay, launching Task Manager. [[open Task Manager]]"}
+{"prompt": "start disk manager", "answer": "Sure, opening Disk Management. [[open Disk Management]]"}
+{"prompt": "launch stability monitor", "answer": "Okay, launching Reliability Monitor. [[open Reliability Monitor]]"}
+{"prompt": "search for esp32 projects", "answer": "Searching the web for esp32 projects. [[search esp32 projects]]"}
+{"prompt": "open the models folder", "answer": "Opening the models folder. [[folder D:/ESPRESSIF O.S/models]]"}
+{"prompt": "can you open live tv", "answer": "Sure, opening Internet TV. [[open Internet TV]]"}
+{"prompt": "open terminal", "answer": "Okay, launching Command Prompt. [[open Command Prompt]]"}
+{"prompt": "add a folder Pftg on d", "answer": "Creating the folder Pftg. [[mkdir D:/Pftg]]"}
+{"prompt": "new file Vob.txt on c", "answer": "Creating Vob.txt. [[newfile C:/Vob.txt]]"}
+{"prompt": "make a file called Fujcg.txt on d", "answer": "Creating Fujcg.txt. [[newfile D:/Fujcg.txt]]"}
+{"prompt": "please open internet", "answer": "Opening Clear Browser. [[open Clear Browser]]"}
+{"prompt": "please open logs", "answer": "Here is Event Viewer. [[open Event Viewer]]"}
+{"prompt": "new folder Dogs on c", "answer": "Creating the folder Dogs. [[mkdir C:/Dogs]]"}
+{"prompt": "pull up wifi settings", "answer": "Sure, opening Network Connections. [[open Network Connections]]"}
+{"prompt": "show the sd card root", "answer": "Opening the sd card root. [[folder D:/]]"}
+{"prompt": "start command prompt", "answer": "Opening Command Prompt. [[open Command Prompt]]"}
+{"prompt": "create a folder named Ucrgm", "answer": "Creating the folder Ucrgm. [[mkdir D:/Ucrgm]]"}
+{"prompt": "open reliability monitor", "answer": "Sure, opening Reliability Monitor. [[open Reliability Monitor]]"}
+{"prompt": "launch reliability monitor", "answer": "Opening Reliability Monitor. [[open Reliability Monitor]]"}
+{"prompt": "show me recycle bin", "answer": "Okay, launching Recycle Bin. [[open Recycle Bin]]"}
+{"prompt": "can you open music", "answer": "Here is Music. [[open Music]]"}
+{"prompt": "search for arduino tutorials", "answer": "Searching the web for arduino tutorials. [[search arduino tutorials]]"}
+{"prompt": "bring up run box", "answer": "Here is Run. [[open Run]]"}
+{"prompt": "create a text file named Uxfvhumu on d", "answer": "Creating Uxfvhumu.txt. [[newfile D:/Uxfvhumu.txt]]"}
+{"prompt": "pull up run dialog", "answer": "Sure, opening Run. [[open Run]]"}
+{"prompt": "mkdir Jxeuhkko", "answer": "Creating the folder Jxeuhkko. [[mkdir D:/Jxeuhkko]]"}
+{"prompt": "bring up pdf reader", "answer": "Opening PDF Viewer. [[open PDF Viewer]]"}
+{"prompt": "show me space game", "answer": "Okay, launching Space Fighter. [[open Space Fighter]]"}
+{"prompt": "create a text file named Mrf", "answer": "Creating Mrf.txt. [[newfile D:/Mrf.txt]]"}
+{"prompt": "mkdir Test on c", "answer": "Creating the folder Test. [[mkdir C:/Test]]"}
+{"prompt": "search the web for arduino tutorials", "answer": "Searching the web for arduino tutorials. [[search arduino tutorials]]"}
+{"prompt": "new file Pftg.txt on d", "answer": "Creating Pftg.txt. [[newfile D:/Pftg.txt]]"}
+{"prompt": "launch media server", "answer": "Here is Media Server. [[open Media Server]]"}
+{"prompt": "new file Tlnnalvg.txt", "answer": "Creating Tlnnalvg.txt. [[newfile D:/Tlnnalvg.txt]]"}
+{"prompt": "go to c drive", "answer": "Opening c drive. [[folder C:/]]"}
+{"prompt": "make a file called Sketches.txt on the sd card", "answer": "Creating Sketches.txt. [[newfile D:/Sketches.txt]]"}
+{"prompt": "start run", "answer": "Opening Run. [[open Run]]"}
+{"prompt": "create a folder named Pictures", "answer": "Creating the folder Pictures. [[mkdir D:/Pictures]]"}
+{"prompt": "bring up files", "answer": "Sure, opening Computer. [[open Computer]]"}
+{"prompt": "launch check for updates", "answer": "Sure, opening Update Center. [[open Update Center]]"}
+{"prompt": "pull up chat", "answer": "Here is AI Assistant. [[open AI Assistant]]"}
+{"prompt": "go to check for updates", "answer": "Opening Update Center. [[open Update Center]]"}
+{"prompt": "start snake", "answer": "Opening Snake. [[open Snake]]"}
+{"prompt": "start taskmgr", "answer": "Okay, launching Task Manager. [[open Task Manager]]"}
+{"prompt": "make a file called Yky.txt", "answer": "Creating Yky.txt. [[newfile D:/Yky.txt]]"}
+{"prompt": "open computer", "answer": "Here is Computer. [[open Computer]]"}
+{"prompt": "open the notepad", "answer": "Okay, launching Text Editor. [[open Text Editor]]"}
+{"prompt": "new file Todo.txt on the sd card", "answer": "Creating Todo.txt. [[newfile D:/Todo.txt]]"}
+{"prompt": "please open my computer", "answer": "Okay, launching Computer. [[open Computer]]"}
+{"prompt": "mkdir Ymganf on c", "answer": "Creating the folder Ymganf. [[mkdir C:/Ymganf]]"}
+{"prompt": "can you open text editor", "answer": "Opening Text Editor. [[open Text Editor]]"}
+{"prompt": "show me wi-fi", "answer": "Opening Network Connections. [[open Network Connections]]"}
+{"prompt": "google esp32 projects", "answer": "Searching the web for esp32 projects. [[search esp32 projects]]"}
+{"prompt": "I want to use about this device", "answer": "Sure, opening System Info. [[open System Info]]"}
+{"prompt": "bring up deleted files", "answer": "Here is Recycle Bin. [[open Recycle Bin]]"}
+{"prompt": "can you open internet tv", "answer": "Okay, launching Internet TV. [[open Internet TV]]"}
+{"prompt": "show me terminal", "answer": "Here is Command Prompt. [[open Command Prompt]]"}
+{"prompt": "open the d drive", "answer": "Opening the d drive. [[folder D:/]]"}
+{"prompt": "pull up installed programs", "answer": "Okay, launching Apps and Features. [[open Apps and Features]]"}
+{"prompt": "pull up passwords and users", "answer": "Opening User Accounts. [[open User Accounts]]"}
+{"prompt": "google weather today", "answer": "Searching the web for weather today. [[search weather today]]"}
+{"prompt": "bring up dlna", "answer": "Here is Media Server. [[open Media Server]]"}
+{"prompt": "launch clear browser", "answer": "Sure, opening Clear Browser. [[open Clear Browser]]"}
+{"prompt": "bring up minesweeper", "answer": "Opening Minesweeper. [[open Minesweeper]]"}
+{"prompt": "make a file called Logs.txt on the sd card", "answer": "Creating Logs.txt. [[newfile D:/Logs.txt]]"}
+{"prompt": "I want to use check for updates", "answer": "Sure, opening Update Center. [[open Update Center]]"}
+{"prompt": "please open chat", "answer": "Here is AI Assistant. [[open AI Assistant]]"}
+{"prompt": "make a folder called Bve", "answer": "Creating the folder Bve. [[mkdir D:/Bve]]"}
+{"prompt": "open file explorer", "answer": "Sure, opening Computer. [[open Computer]]"}
+{"prompt": "can you open photos", "answer": "Opening Photos. [[open Photos]]"}
+{"prompt": "open the space fighter", "answer": "Okay, launching Space Fighter. [[open Space Fighter]]"}
+{"prompt": "make a file called Movies.txt on d", "answer": "Creating Movies.txt. [[newfile D:/Movies.txt]]"}
+{"prompt": "show me internet", "answer": "Sure, opening Clear Browser. [[open Clear Browser]]"}
+{"prompt": "I want to use management console", "answer": "Sure, opening Computer Management. [[open Computer Management]]"}
+{"prompt": "show me clear browser", "answer": "Here is Clear Browser. [[open Clear Browser]]"}
+{"prompt": "start live tv", "answer": "Here is Internet TV. [[open Internet TV]]"}
+{"prompt": "can you open pdf viewer", "answer": "Sure, opening PDF Viewer. [[open PDF Viewer]]"}
+{"prompt": "go to internal drive", "answer": "Opening internal drive. [[folder C:/]]"}
+{"prompt": "open web browser", "answer": "Here is Clear Browser. [[open Clear Browser]]"}
+{"prompt": "go to archive viewer", "answer": "Opening Zip Viewer. [[open Zip Viewer]]"}
+{"prompt": "I want to use minesweeper", "answer": "Okay, launching Minesweeper. [[open Minesweeper]]"}
+{"prompt": "delete everything", "answer": "I can't delete or format things for you. Use Computer or Disk Management yourself."}
+{"prompt": "start browser", "answer": "Here is Clear Browser. [[open Clear Browser]]"}
+{"prompt": "make a file called Downloads.txt on the sd card", "answer": "Creating Downloads.txt. [[newfile D:/Downloads.txt]]"}
+{"prompt": "pull up pdf viewer", "answer": "Okay, launching PDF Viewer. [[open PDF Viewer]]"}
+{"prompt": "can you open run", "answer": "Opening Run. [[open Run]]"}
+{"prompt": "power off", "answer": "I'll shut the device down after you confirm. [[shutdown]]"}
+{"prompt": "start disk management", "answer": "Here is Disk Management. [[open Disk Management]]"}
+{"prompt": "launch space game", "answer": "Here is Space Fighter. [[open Space Fighter]]"}
+{"prompt": "open the processes", "answer": "Opening Task Manager. [[open Task Manager]]"}
+{"prompt": "can you open dlna", "answer": "Sure, opening Media Server. [[open Media Server]]"}
+{"prompt": "mkdir Hncv on the sd card", "answer": "Creating the folder Hncv. [[mkdir D:/Hncv]]"}
+{"prompt": "please open command prompt", "answer": "Sure, opening Command Prompt. [[open Command Prompt]]"}
+{"prompt": "launch task manager", "answer": "Okay, launching Task Manager. [[open Task Manager]]"}
+{"prompt": "make a file called Kdmuosvj.txt on c", "answer": "Creating Kdmuosvj.txt. [[newfile C:/Kdmuosvj.txt]]"}
+{"prompt": "create a folder named Whyswdj on d", "answer": "Creating the folder Whyswdj. [[mkdir D:/Whyswdj]]"}
+{"prompt": "run tv", "answer": "Here is Internet TV. [[open Internet TV]]"}
+{"prompt": "new file Lke.txt", "answer": "Creating Lke.txt. [[newfile D:/Lke.txt]]"}
+{"prompt": "run settings", "answer": "Here is Settings. [[open Settings]]"}
+{"prompt": "open stability monitor", "answer": "Here is Reliability Monitor. [[open Reliability Monitor]]"}
+{"prompt": "pull up music player", "answer": "Sure, opening Music. [[open Music]]"}
+{"prompt": "search the web for cat videos", "answer": "Searching the web for cat videos. [[search cat videos]]"}
+{"prompt": "make a folder called Ndm", "answer": "Creating the folder Ndm. [[mkdir D:/Ndm]]"}
+{"prompt": "I want to use taskmgr", "answer": "Opening Task Manager. [[open Task Manager]]"}
+{"prompt": "I want to use notepad", "answer": "Here is Text Editor. [[open Text Editor]]"}
+{"prompt": "create a text file named New Stuff on the sd card", "answer": "Creating New Stuff.txt. [[newfile D:/New Stuff.txt]]"}
+{"prompt": "open the tv", "answer": "Okay, launching Internet TV. [[open Internet TV]]"}
+{"prompt": "open pictures", "answer": "Here is Photos. [[open Photos]]"}
+{"prompt": "launch system information", "answer": "Okay, launching System Info. [[open System Info]]"}
+{"prompt": "create a text file named Yvgaknw on c", "answer": "Creating Yvgaknw.txt. [[newfile C:/Yvgaknw.txt]]"}
+{"prompt": "go to editor", "answer": "Here is Text Editor. [[open Text Editor]]"}
+{"prompt": "search the web for how to flash esp32", "answer": "Searching the web for how to flash esp32. [[search how to flash esp32]]"}
+{"prompt": "I want to use control panel", "answer": "Okay, launching Settings. [[open Settings]]"}
+{"prompt": "launch ai assistant", "answer": "Opening AI Assistant. [[open AI Assistant]]"}
+{"prompt": "can you open zip files", "answer": "Here is Zip Viewer. [[open Zip Viewer]]"}
+{"prompt": "can you open network settings", "answer": "Okay, launching Network Connections. [[open Network Connections]]"}
+{"prompt": "please open accounts", "answer": "Opening User Accounts. [[open User Accounts]]"}
+{"prompt": "create a folder named Music", "answer": "Creating the folder Music. [[mkdir D:/Music]]"}
+{"prompt": "go to d drive", "answer": "Opening d drive. [[folder D:/]]"}
+{"prompt": "run preferences", "answer": "Opening Settings. [[open Settings]]"}
+{"prompt": "I want to use partitions", "answer": "Sure, opening Disk Management. [[open Disk Management]]"}
+{"prompt": "bring up calculator", "answer": "Opening Calculator. [[open Calculator]]"}
+{"prompt": "run running tasks", "answer": "Sure, opening Task Manager. [[open Task Manager]]"}
+{"prompt": "run pictures", "answer": "Opening Photos. [[open Photos]]"}
+{"prompt": "open the management console", "answer": "Opening Computer Management. [[open Computer Management]]"}
+{"prompt": "browse internal drive", "answer": "Opening internal drive. [[folder C:/]]"}
+{"prompt": "go to chat", "answer": "Opening AI Assistant. [[open AI Assistant]]"}
+{"prompt": "open the deleted files", "answer": "Okay, launching Recycle Bin. [[open Recycle Bin]]"}
+{"prompt": "new file Mdceln.txt on the sd card", "answer": "Creating Mdceln.txt. [[newfile D:/Mdceln.txt]]"}
+{"prompt": "make a file called Reports.txt on d", "answer": "Creating Reports.txt. [[newfile D:/Reports.txt]]"}
+{"prompt": "I want to use media server", "answer": "Sure, opening Media Server. [[open Media Server]]"}
+{"prompt": "open the explorer", "answer": "Opening Computer. [[open Computer]]"}
+{"prompt": "can you open calculator", "answer": "Sure, opening Calculator. [[open Calculator]]"}
+{"prompt": "new file Ideas.txt on the c drive", "answer": "Creating Ideas.txt. [[newfile C:/Ideas.txt]]"}
+{"prompt": "run network settings", "answer": "Opening Network Connections. [[open Network Connections]]"}
+{"prompt": "turn the board off", "answer": "I'll shut the device down after you confirm. [[shutdown]]"}
+{"prompt": "add a folder Notes on the sd card", "answer": "Creating the folder Notes. [[mkdir D:/Notes]]"}
+{"prompt": "pull up partitions", "answer": "Sure, opening Disk Management. [[open Disk Management]]"}
+{"prompt": "make a file called Psp.txt on the c drive", "answer": "Creating Psp.txt. [[newfile C:/Psp.txt]]"}
+{"prompt": "show me network connections", "answer": "Okay, launching Network Connections. [[open Network Connections]]"}
+{"prompt": "go to the desktop", "answer": "Showing the desktop. [[desktop]]"}
+{"prompt": "can you open pdf reader", "answer": "Opening PDF Viewer. [[open PDF Viewer]]"}
+{"prompt": "look up arduino tutorials", "answer": "Searching the web for arduino tutorials. [[search arduino tutorials]]"}
+{"prompt": "go to recycle bin", "answer": "Here is Recycle Bin. [[open Recycle Bin]]"}
+{"prompt": "open uninstall programs", "answer": "Opening Apps and Features. [[open Apps and Features]]"}
+{"prompt": "please open archive viewer", "answer": "Opening Zip Viewer. [[open Zip Viewer]]"}
+{"prompt": "pull up device manager", "answer": "Sure, opening Device Manager. [[open Device Manager]]"}
+{"prompt": "open drive manager", "answer": "Okay, launching Disk Management. [[open Disk Management]]"}
+{"prompt": "new file Receipts.txt", "answer": "Creating Receipts.txt. [[newfile D:/Receipts.txt]]"}
+{"prompt": "bring up media server", "answer": "Opening Media Server. [[open Media Server]]"}
+{"prompt": "pull up task manager", "answer": "Here is Task Manager. [[open Task Manager]]"}
+{"prompt": "restart the os", "answer": "I'll restart the device after you confirm. [[restart]]"}
+{"prompt": "go to photo viewer", "answer": "Sure, opening Photos. [[open Photos]]"}
+{"prompt": "make a folder called Uyx on c", "answer": "Creating the folder Uyx. [[mkdir C:/Uyx]]"}
+{"prompt": "make a file called Save Files.txt on the c drive", "answer": "Creating Save Files.txt. [[newfile C:/Save Files.txt]]"}
+{"prompt": "run web browser", "answer": "Opening Clear Browser. [[open Clear Browser]]"}
+{"prompt": "make a folder called Cats on c", "answer": "Creating the folder Cats. [[mkdir C:/Cats]]"}
+{"prompt": "make a folder called Hrrhv", "answer": "Creating the folder Hrrhv. [[mkdir D:/Hrrhv]]"}
+{"prompt": "create a folder named Art", "answer": "Creating the folder Art. [[mkdir D:/Art]]"}
+{"prompt": "add a folder Books on the sd card", "answer": "Creating the folder Books. [[mkdir D:/Books]]"}
+{"prompt": "can you open wi-fi", "answer": "Opening Network Connections. [[open Network Connections]]"}
+{"prompt": "open the event log", "answer": "Sure, opening Event Viewer. [[open Event Viewer]]"}
+{"prompt": "new folder New Stuff on the sd card", "answer": "Creating the folder New Stuff. [[mkdir D:/New Stuff]]"}
+{"prompt": "show the sounds folder", "answer": "Opening the sounds folder. [[folder C:/ESPRESSIF O.S/sounds]]"}
+{"prompt": "pull up image viewer", "answer": "Sure, opening Image Viewer. [[open Image Viewer]]"}
+{"prompt": "google arduino tutorials", "answer": "Searching the web for arduino tutorials. [[search arduino tutorials]]"}
+{"prompt": "bring up web browser", "answer": "Sure, opening Clear Browser. [[open Clear Browser]]"}
+{"prompt": "open the device info", "answer": "Sure, opening System Info. [[open System Info]]"}
+{"prompt": "bring up internet tv", "answer": "Okay, launching Internet TV. [[open Internet TV]]"}
+{"prompt": "run run box", "answer": "Here is Run. [[open Run]]"}
+{"prompt": "create a text file named Ndm", "answer": "Creating Ndm.txt. [[newfile D:/Ndm.txt]]"}
+{"prompt": "make a folder called Robots on the c drive", "answer": "Creating the folder Robots. [[mkdir C:/Robots]]"}
+{"prompt": "go to installed programs", "answer": "Opening Apps and Features. [[open Apps and Features]]"}
+{"prompt": "create a text file named Notes on the sd card", "answer": "Creating Notes.txt. [[newfile D:/Notes.txt]]"}
+{"prompt": "can you open logs", "answer": "Opening Event Viewer. [[open Event Viewer]]"}
+{"prompt": "pull up preferences", "answer": "Here is Settings. [[open Settings]]"}
+{"prompt": "open archive viewer", "answer": "Opening Zip Viewer. [[open Zip Viewer]]"}
+{"prompt": "add a folder Homework on the sd card", "answer": "Creating the folder Homework. [[mkdir D:/Homework]]"}
+{"prompt": "open wi-fi", "answer": "Opening Network Connections. [[open Network Connections]]"}
+{"prompt": "show me what is on the sounds folder", "answer": "Opening the sounds folder. [[folder C:/ESPRESSIF O.S/sounds]]"}
+{"prompt": "launch zip viewer", "answer": "Here is Zip Viewer. [[open Zip Viewer]]"}
+{"prompt": "go to text editor", "answer": "Sure, opening Text Editor. [[open Text Editor]]"}
+{"prompt": "open disk management", "answer": "Opening Disk Management. [[open Disk Management]]"}
+{"prompt": "please open songs", "answer": "Okay, launching Music. [[open Music]]"}
+{"prompt": "create a folder named Firmware on d", "answer": "Creating the folder Firmware. [[mkdir D:/Firmware]]"}
+{"prompt": "go to cmd", "answer": "Opening Command Prompt. [[open Command Prompt]]"}
+{"prompt": "run stability monitor", "answer": "Opening Reliability Monitor. [[open Reliability Monitor]]"}
+{"prompt": "add a folder Buvmc on the sd card", "answer": "Creating the folder Buvmc. [[mkdir D:/Buvmc]]"}
+{"prompt": "add a folder Heno on c", "answer": "Creating the folder Heno. [[mkdir C:/Heno]]"}
+{"prompt": "make a folder called Downloads on the sd card", "answer": "Creating the folder Downloads. [[mkdir D:/Downloads]]"}
+{"prompt": "pull up editor", "answer": "Opening Text Editor. [[open Text Editor]]"}
+{"prompt": "new file Books.txt on the sd card", "answer": "Creating Books.txt. [[newfile D:/Books.txt]]"}
+{"prompt": "show me zip viewer", "answer": "Sure, opening Zip Viewer. [[open Zip Viewer]]"}
+{"prompt": "open music player", "answer": "Here is Music. [[open Music]]"}
+{"prompt": "run dlna", "answer": "Sure, opening Media Server. [[open Media Server]]"}
+{"prompt": "pull up wi-fi", "answer": "Opening Network Connections. [[open Network Connections]]"}
+{"prompt": "open the partitions", "answer": "Here is Disk Management. [[open Disk Management]]"}
+{"prompt": "go to the os folder", "answer": "Opening the os folder. [[folder C:/ESPRESSIF O.S]]"}
+{"prompt": "launch pdf viewer", "answer": "Sure, opening PDF Viewer. [[open PDF Viewer]]"}
+{"prompt": "open the preferences", "answer": "Here is Settings. [[open Settings]]"}
+{"prompt": "I want to use updates", "answer": "Sure, opening Update Center. [[open Update Center]]"}
+{"prompt": "new file Heno.txt on c", "answer": "Creating Heno.txt. [[newfile C:/Heno.txt]]"}
+{"prompt": "show the desktop", "answer": "Showing the desktop. [[desktop]]"}
+{"prompt": "run browser", "answer": "Here is Clear Browser. [[open Clear Browser]]"}
+{"prompt": "bring up device info", "answer": "Okay, launching System Info. [[open System Info]]"}
+{"prompt": "run music", "answer": "Sure, opening Music. [[open Music]]"}
+{"prompt": "new file Pss.txt", "answer": "Creating Pss.txt. [[newfile D:/Pss.txt]]"}
+{"prompt": "create a folder named Demo", "answer": "Creating the folder Demo. [[mkdir D:/Demo]]"}
+{"prompt": "thank you", "answer": "Anytime!"}
+{"prompt": "create a text file named Cgdnpxo on the c drive", "answer": "Creating Cgdnpxo.txt. [[newfile C:/Cgdnpxo.txt]]"}
+{"prompt": "make a file called Buvmc.txt on the sd card", "answer": "Creating Buvmc.txt. [[newfile D:/Buvmc.txt]]"}
+{"prompt": "please open disk manager", "answer": "Opening Disk Management. [[open Disk Management]]"}
+{"prompt": "start system info", "answer": "Opening System Info. [[open System Info]]"}
+{"prompt": "add a folder Ideas on the c drive", "answer": "Creating the folder Ideas. [[mkdir C:/Ideas]]"}
+{"prompt": "search the web for fat32 format", "answer": "Searching the web for fat32 format. [[search fat32 format]]"}
+{"prompt": "new file Recipes.txt on the sd card", "answer": "Creating Recipes.txt. [[newfile D:/Recipes.txt]]"}
+{"prompt": "run run dialog", "answer": "Here is Run. [[open Run]]"}
+{"prompt": "make a folder called Rofaau", "answer": "Creating the folder Rofaau. [[mkdir D:/Rofaau]]"}
+{"prompt": "add a folder Kdmuosvj on c", "answer": "Creating the folder Kdmuosvj. [[mkdir C:/Kdmuosvj]]"}
+{"prompt": "launch user accounts", "answer": "Opening User Accounts. [[open User Accounts]]"}
+{"prompt": "make a file called Whyswdj.txt on d", "answer": "Creating Whyswdj.txt. [[newfile D:/Whyswdj.txt]]"}
+{"prompt": "pull up breakout", "answer": "Opening Breakout. [[open Breakout]]"}
+{"prompt": "open the update center", "answer": "Sure, opening Update Center. [[open Update Center]]"}
+{"prompt": "launch zip files", "answer": "Here is Zip Viewer. [[open Zip Viewer]]"}
+{"prompt": "please open zip viewer", "answer": "Okay, launching Zip Viewer. [[open Zip Viewer]]"}
+{"prompt": "launch drive manager", "answer": "Sure, opening Disk Management. [[open Disk Management]]"}
+{"prompt": "open my computer", "answer": "Sure, opening Computer. [[open Computer]]"}
+{"prompt": "run disk management", "answer": "Okay, launching Disk Management. [[open Disk Management]]"}
+{"prompt": "new file Ymganf.txt on c", "answer": "Creating Ymganf.txt. [[newfile C:/Ymganf.txt]]"}
+{"prompt": "I want to use console", "answer": "Here is Command Prompt. [[open Command Prompt]]"}
+{"prompt": "make a file called Itili.txt", "answer": "Creating Itili.txt. [[newfile D:/Itili.txt]]"}
+{"prompt": "open internet", "answer": "Opening Clear Browser. [[open Clear Browser]]"}
+{"prompt": "bring up processes", "answer": "Sure, opening Task Manager. [[open Task Manager]]"}
+{"prompt": "add a folder Ohouof", "answer": "Creating the folder Ohouof. [[mkdir D:/Ohouof]]"}
+{"prompt": "go to management console", "answer": "Sure, opening Computer Management. [[open Computer Management]]"}
+{"prompt": "create a text file named Pictures", "answer": "Creating Pictures.txt. [[newfile D:/Pictures.txt]]"}
+{"prompt": "run notepad", "answer": "Sure, opening Text Editor. [[open Text Editor]]"}
+{"prompt": "search the web for weather today", "answer": "Searching the web for weather today. [[search weather today]]"}
+{"prompt": "pull up run box", "answer": "Sure, opening Run. [[open Run]]"}
+{"prompt": "new file Rfcd.txt", "answer": "Creating Rfcd.txt. [[newfile D:/Rfcd.txt]]"}
+{"prompt": "show me pdf reader", "answer": "Here is PDF Viewer. [[open PDF Viewer]]"}
+{"prompt": "please open tv", "answer": "Okay, launching Internet TV. [[open Internet TV]]"}
+{"prompt": "new file Lyrfelj.txt on the sd card", "answer": "Creating Lyrfelj.txt. [[newfile D:/Lyrfelj.txt]]"}
+{"prompt": "pull up command prompt", "answer": "Okay, launching Command Prompt. [[open Command Prompt]]"}
+{"prompt": "start files", "answer": "Opening Computer. [[open Computer]]"}
+{"prompt": "make a file called School.txt on the sd card", "answer": "Creating School.txt. [[newfile D:/School.txt]]"}
+{"prompt": "google retro games", "answer": "Searching the web for retro games. [[search retro games]]"}
+{"prompt": "shut down", "answer": "I'll shut the device down after you confirm. [[shutdown]]"}
+{"prompt": "browse the d drive", "answer": "Opening the d drive. [[folder D:/]]"}
+{"prompt": "please open settings", "answer": "Opening Settings. [[open Settings]]"}
+{"prompt": "new file Rfoui.txt on the c drive", "answer": "Creating Rfoui.txt. [[newfile C:/Rfoui.txt]]"}
+{"prompt": "look up linux commands", "answer": "Searching the web for linux commands. [[search linux commands]]"}
+{"prompt": "please open power options", "answer": "Opening Power Options. [[open Power Options]]"}
+{"prompt": "create a text file named Advuxulg", "answer": "Creating Advuxulg.txt. [[newfile D:/Advuxulg.txt]]"}
+{"prompt": "show me run dialog", "answer": "Sure, opening Run. [[open Run]]"}
+{"prompt": "start internet", "answer": "Sure, opening Clear Browser. [[open Clear Browser]]"}
+{"prompt": "can you open deleted files", "answer": "Opening Recycle Bin. [[open Recycle Bin]]"}
+{"prompt": "run control panel", "answer": "Opening Settings. [[open Settings]]"}
+{"prompt": "show the models folder", "answer": "Opening the models folder. [[folder D:/ESPRESSIF O.S/models]]"}
+{"prompt": "open the text editor", "answer": "Opening Text Editor. [[open Text Editor]]"}
+{"prompt": "open the my computer", "answer": "Opening Computer. [[open Computer]]"}
+{"prompt": "add a folder Utgc on the c drive", "answer": "Creating the folder Utgc. [[mkdir C:/Utgc]]"}
+{"prompt": "open apps and features", "answer": "Okay, launching Apps and Features. [[open Apps and Features]]"}
+{"prompt": "make a file called Taxes.txt on the sd card", "answer": "Creating Taxes.txt. [[newfile D:/Taxes.txt]]"}
+{"prompt": "start pdf viewer", "answer": "Opening PDF Viewer. [[open PDF Viewer]]"}
+{"prompt": "bring up computer", "answer": "Here is Computer. [[open Computer]]"}
+{"prompt": "show the d drive", "answer": "Opening the d drive. [[folder D:/]]"}
+{"prompt": "show me what is on the os folder", "answer": "Opening the os folder. [[folder C:/ESPRESSIF O.S]]"}
+{"prompt": "reboot the board", "answer": "I'll restart the device after you confirm. [[restart]]"}
+{"prompt": "go to internet", "answer": "Opening Clear Browser. [[open Clear Browser]]"}
+{"prompt": "please open hardware list", "answer": "Opening Device Manager. [[open Device Manager]]"}
+{"prompt": "run editor", "answer": "Here is Text Editor. [[open Text Editor]]"}
+{"prompt": "create a folder named Reports on d", "answer": "Creating the folder Reports. [[mkdir D:/Reports]]"}
+{"prompt": "open the zip viewer", "answer": "Here is Zip Viewer. [[open Zip Viewer]]"}
+{"prompt": "google linux commands", "answer": "Searching the web for linux commands. [[search linux commands]]"}
+{"prompt": "look up esp32 projects", "answer": "Searching the web for esp32 projects. [[search esp32 projects]]"}
+{"prompt": "show me music", "answer": "Okay, launching Music. [[open Music]]"}
+{"prompt": "run ai assistant", "answer": "Okay, launching AI Assistant. [[open AI Assistant]]"}
+{"prompt": "show me what is on d drive", "answer": "Opening d drive. [[folder D:/]]"}
+{"prompt": "start management console", "answer": "Opening Computer Management. [[open Computer Management]]"}
+{"prompt": "show me apps and features", "answer": "Sure, opening Apps and Features. [[open Apps and Features]]"}
+{"prompt": "make a file called Manuals.txt on the sd card", "answer": "Creating Manuals.txt. [[newfile D:/Manuals.txt]]"}
+{"prompt": "run accounts", "answer": "Sure, opening User Accounts. [[open User Accounts]]"}
+{"prompt": "open zip files", "answer": "Sure, opening Zip Viewer. [[open Zip Viewer]]"}
+{"prompt": "open ai assistant", "answer": "Okay, launching AI Assistant. [[open AI Assistant]]"}
+{"prompt": "launch web browser", "answer": "Opening Clear Browser. [[open Clear Browser]]"}
+{"prompt": "launch explorer", "answer": "Opening Computer. [[open Computer]]"}
+{"prompt": "please open image viewer", "answer": "Here is Image Viewer. [[open Image Viewer]]"}
+{"prompt": "new folder Injwjnbj on the sd card", "answer": "Creating the folder Injwjnbj. [[mkdir D:/Injwjnbj]]"}
+{"prompt": "start reliability monitor", "answer": "Okay, launching Reliability Monitor. [[open Reliability Monitor]]"}
+{"prompt": "go to computer", "answer": "Okay, launching Computer. [[open Computer]]"}
+{"prompt": "new folder Tlnnalvg", "answer": "Creating the folder Tlnnalvg. [[mkdir D:/Tlnnalvg]]"}
+{"prompt": "start calc", "answer": "Okay, launching Calculator. [[open Calculator]]"}
+{"prompt": "create a text file named Homework on the sd card", "answer": "Creating Homework.txt. [[newfile D:/Homework.txt]]"}
+{"prompt": "start user accounts", "answer": "Sure, opening User Accounts. [[open User Accounts]]"}
+{"prompt": "show me assistant", "answer": "Sure, opening AI Assistant. [[open AI Assistant]]"}
+{"prompt": "start editor", "answer": "Sure, opening Text Editor. [[open Text Editor]]"}
+{"prompt": "go to my computer", "answer": "Opening Computer. [[open Computer]]"}
+{"prompt": "hello", "answer": "Hi! I can answer questions about the Espressif OS or open apps for you."}
+{"prompt": "open c drive", "answer": "Opening c drive. [[folder C:/]]"}
+{"prompt": "please open text editor", "answer": "Okay, launching Text Editor. [[open Text Editor]]"}
+{"prompt": "new file Ldehyg.txt on the c drive", "answer": "Creating Ldehyg.txt. [[newfile C:/Ldehyg.txt]]"}
+{"prompt": "launch minesweeper", "answer": "Here is Minesweeper. [[open Minesweeper]]"}
+{"prompt": "format the sd card", "answer": "I can't format drives. Open Disk Management and use Format yourself. Want me to open it? Say open disk management."}
+{"prompt": "run personalize", "answer": "Here is Settings. [[open Settings]]"}
+{"prompt": "add a folder Vob on c", "answer": "Creating the folder Vob. [[mkdir C:/Vob]]"}
+{"prompt": "I want to use space game", "answer": "Sure, opening Space Fighter. [[open Space Fighter]]"}
+{"prompt": "pull up assistant", "answer": "Opening AI Assistant. [[open AI Assistant]]"}
+{"prompt": "go to calc", "answer": "Sure, opening Calculator. [[open Calculator]]"}
+{"prompt": "launch photos", "answer": "Here is Photos. [[open Photos]]"}
+{"prompt": "show me stability monitor", "answer": "Opening Reliability Monitor. [[open Reliability Monitor]]"}
+{"prompt": "I want to use stability monitor", "answer": "Sure, opening Reliability Monitor. [[open Reliability Monitor]]"}
+{"prompt": "what is the weather", "answer": "I can't check the weather, but I can search the web for it. Say: search for weather."}
+{"prompt": "I want to use power options", "answer": "Okay, launching Power Options. [[open Power Options]]"}
+{"prompt": "create a text file named Aph", "answer": "Creating Aph.txt. [[newfile D:/Aph.txt]]"}
+{"prompt": "start network connections", "answer": "Here is Network Connections. [[open Network Connections]]"}
+{"prompt": "pull up settings", "answer": "Opening Settings. [[open Settings]]"}
+{"prompt": "please open snake", "answer": "Here is Snake. [[open Snake]]"}
+{"prompt": "I want to use installed programs", "answer": "Sure, opening Apps and Features. [[open Apps and Features]]"}
+{"prompt": "show me media server", "answer": "Sure, opening Media Server. [[open Media Server]]"}
+{"prompt": "can you open browser", "answer": "Opening Clear Browser. [[open Clear Browser]]"}
+{"prompt": "can you open hardware list", "answer": "Sure, opening Device Manager. [[open Device Manager]]"}
+{"prompt": "hi", "answer": "Hello! What do you need?"}
+{"prompt": "create a folder named Mdceln on the sd card", "answer": "Creating the folder Mdceln. [[mkdir D:/Mdceln]]"}
+{"prompt": "mkdir Rfoui on the c drive", "answer": "Creating the folder Rfoui. [[mkdir C:/Rfoui]]"}
+{"prompt": "make a file called Eabs.txt on the c drive", "answer": "Creating Eabs.txt. [[newfile C:/Eabs.txt]]"}
+{"prompt": "run clear browser", "answer": "Here is Clear Browser. [[open Clear Browser]]"}
+{"prompt": "create a text file named Dcmtlo on c", "answer": "Creating Dcmtlo.txt. [[newfile C:/Dcmtlo.txt]]"}
+{"prompt": "bring up device manager", "answer": "Here is Device Manager. [[open Device Manager]]"}
+{"prompt": "open the photos", "answer": "Okay, launching Photos. [[open Photos]]"}
+{"prompt": "I want to use breakout", "answer": "Okay, launching Breakout. [[open Breakout]]"}
+{"prompt": "show me uninstall programs", "answer": "Sure, opening Apps and Features. [[open Apps and Features]]"}
+{"prompt": "add a folder Games", "answer": "Creating the folder Games. [[mkdir D:/Games]]"}
+{"prompt": "open browser", "answer": "Okay, launching Clear Browser. [[open Clear Browser]]"}
+{"prompt": "go to the c drive", "answer": "Opening the c drive. [[folder C:/]]"}
+{"prompt": "I want to use dlna", "answer": "Sure, opening Media Server. [[open Media Server]]"}
+{"prompt": "new file Bve.txt", "answer": "Creating Bve.txt. [[newfile D:/Bve.txt]]"}
+{"prompt": "I want to use passwords and users", "answer": "Okay, launching User Accounts. [[open User Accounts]]"}
+{"prompt": "new folder Fndci on c", "answer": "Creating the folder Fndci. [[mkdir C:/Fndci]]"}
+{"prompt": "launch snake", "answer": "Sure, opening Snake. [[open Snake]]"}
+{"prompt": "open assistant", "answer": "Here is AI Assistant. [[open AI Assistant]]"}
+{"prompt": "show me what is on the c drive", "answer": "Opening the c drive. [[folder C:/]]"}
+{"prompt": "I want to use wifi settings", "answer": "Here is Network Connections. [[open Network Connections]]"}
+{"prompt": "I want to use songs", "answer": "Okay, launching Music. [[open Music]]"}
+{"prompt": "make a folder called Save Files on the c drive", "answer": "Creating the folder Save Files. [[mkdir C:/Save Files]]"}
+{"prompt": "show d drive", "answer": "Opening d drive. [[folder D:/]]"}
+{"prompt": "go to device manager", "answer": "Sure, opening Device Manager. [[open Device Manager]]"}
+{"prompt": "create a text file named Trip", "answer": "Creating Trip.txt. [[newfile D:/Trip.txt]]"}
+{"prompt": "make a file called Ohouof.txt", "answer": "Creating Ohouof.txt. [[newfile D:/Ohouof.txt]]"}
+{"prompt": "add a folder Cgdnpxo on the c drive", "answer": "Creating the folder Cgdnpxo. [[mkdir C:/Cgdnpxo]]"}
+{"prompt": "search the web for windows 7 wallpapers", "answer": "Searching the web for windows 7 wallpapers. [[search windows 7 wallpapers]]"}
+{"prompt": "who are you", "answer": "I'm the small AI assistant that runs on this ESP32-P4 board. I can answer questions and open apps."}
+{"prompt": "add a folder Advuxulg", "answer": "Creating the folder Advuxulg. [[mkdir D:/Advuxulg]]"}
+{"prompt": "make a file called Hrrhv.txt", "answer": "Creating Hrrhv.txt. [[newfile D:/Hrrhv.txt]]"}
+{"prompt": "make a file called Stuff.txt on the sd card", "answer": "Creating Stuff.txt. [[newfile D:/Stuff.txt]]"}
+{"prompt": "can you open management console", "answer": "Opening Computer Management. [[open Computer Management]]"}
+{"prompt": "show the c drive", "answer": "Opening the c drive. [[folder C:/]]"}
+{"prompt": "can you open passwords and users", "answer": "Okay, launching User Accounts. [[open User Accounts]]"}
+{"prompt": "make a folder called Vmct on c", "answer": "Creating the folder Vmct. [[mkdir C:/Vmct]]"}
+{"prompt": "open the cmd", "answer": "Opening Command Prompt. [[open Command Prompt]]"}
+{"prompt": "please open network settings", "answer": "Okay, launching Network Connections. [[open Network Connections]]"}
+{"prompt": "new folder Projects", "answer": "Creating the folder Projects. [[mkdir D:/Projects]]"}
+{"prompt": "make a file called Art.txt", "answer": "Creating Art.txt. [[newfile D:/Art.txt]]"}
+{"prompt": "run archive viewer", "answer": "Here is Zip Viewer. [[open Zip Viewer]]"}
+{"prompt": "bring up snake game", "answer": "Okay, launching Snake. [[open Snake]]"}
+{"prompt": "launch pictures", "answer": "Okay, launching Photos. [[open Photos]]"}
+{"prompt": "open the run", "answer": "Okay, launching Run. [[open Run]]"}
+{"prompt": "please open terminal", "answer": "Okay, launching Command Prompt. [[open Command Prompt]]"}
+{"prompt": "can you open recycle bin", "answer": "Opening Recycle Bin. [[open Recycle Bin]]"}
+{"prompt": "shutdown", "answer": "I'll shut the device down after you confirm. [[shutdown]]"}
+{"prompt": "I want to use zip files", "answer": "Okay, launching Zip Viewer. [[open Zip Viewer]]"}
+{"prompt": "go to system information", "answer": "Opening System Info. [[open System Info]]"}
+{"prompt": "bring up notepad", "answer": "Opening Text Editor. [[open Text Editor]]"}
+{"prompt": "open image viewer", "answer": "Opening Image Viewer. [[open Image Viewer]]"}
+{"prompt": "google windows 7 wallpapers", "answer": "Searching the web for windows 7 wallpapers. [[search windows 7 wallpapers]]"}
+{"prompt": "open update center", "answer": "Here is Update Center. [[open Update Center]]"}
+{"prompt": "show me songs", "answer": "Sure, opening Music. [[open Music]]"}
+{"prompt": "create a folder named Eabs on the c drive", "answer": "Creating the folder Eabs. [[mkdir C:/Eabs]]"}
+{"prompt": "pull up control panel", "answer": "Okay, launching Settings. [[open Settings]]"}
+{"prompt": "new file Drafts.txt on c", "answer": "Creating Drafts.txt. [[newfile C:/Drafts.txt]]"}
+{"prompt": "look up windows 7 wallpapers", "answer": "Searching the web for windows 7 wallpapers. [[search windows 7 wallpapers]]"}
+{"prompt": "go to system info", "answer": "Okay, launching System Info. [[open System Info]]"}
+{"prompt": "create a folder named Pgjebp on the sd card", "answer": "Creating the folder Pgjebp. [[mkdir D:/Pgjebp]]"}
+{"prompt": "I want to use personalize", "answer": "Opening Settings. [[open Settings]]"}
+{"prompt": "can you open network connections", "answer": "Sure, opening Network Connections. [[open Network Connections]]"}
+{"prompt": "make a file called Backups.txt on the c drive", "answer": "Creating Backups.txt. [[newfile C:/Backups.txt]]"}
+{"prompt": "open passwords and users", "answer": "Sure, opening User Accounts. [[open User Accounts]]"}
+{"prompt": "I want to use run box", "answer": "Here is Run. [[open Run]]"}
+{"prompt": "I want to use mahjong", "answer": "Here is Mahjong. [[open Mahjong]]"}
+{"prompt": "pull up hardware list", "answer": "Here is Device Manager. [[open Device Manager]]"}
+{"prompt": "make a folder called Pss", "answer": "Creating the folder Pss. [[mkdir D:/Pss]]"}
+{"prompt": "open snake game", "answer": "Here is Snake. [[open Snake]]"}
+{"prompt": "new folder Docs", "answer": "Creating the folder Docs. [[mkdir D:/Docs]]"}
+{"prompt": "search for linux commands", "answer": "Searching the web for linux commands. [[search linux commands]]"}
+{"prompt": "make a file called Tgkcm.txt", "answer": "Creating Tgkcm.txt. [[newfile D:/Tgkcm.txt]]"}
+{"prompt": "make a file called Music.txt", "answer": "Creating Music.txt. [[newfile D:/Music.txt]]"}
+{"prompt": "start apps and features", "answer": "Here is Apps and Features. [[open Apps and Features]]"}
+{"prompt": "go to the models folder", "answer": "Opening the models folder. [[folder D:/ESPRESSIF O.S/models]]"}
+{"prompt": "show me device info", "answer": "Sure, opening System Info. [[open System Info]]"}
+{"prompt": "browse the models folder", "answer": "Opening the models folder. [[folder D:/ESPRESSIF O.S/models]]"}
+{"prompt": "go to live tv", "answer": "Okay, launching Internet TV. [[open Internet TV]]"}
+{"prompt": "launch file explorer", "answer": "Opening Computer. [[open Computer]]"}
+{"prompt": "start processes", "answer": "Okay, launching Task Manager. [[open Task Manager]]"}
+{"prompt": "start calculator", "answer": "Okay, launching Calculator. [[open Calculator]]"}
+{"prompt": "show me power plan", "answer": "Okay, launching Power Options. [[open Power Options]]"}
+{"prompt": "new file Cars.txt on c", "answer": "Creating Cars.txt. [[newfile C:/Cars.txt]]"}
+{"prompt": "start file explorer", "answer": "Okay, launching Computer. [[open Computer]]"}
+{"prompt": "search the web for linux commands", "answer": "Searching the web for linux commands. [[search linux commands]]"}
+{"prompt": "start wifi settings", "answer": "Okay, launching Network Connections. [[open Network Connections]]"}
+{"prompt": "search for retro games", "answer": "Searching the web for retro games. [[search retro games]]"}
+{"prompt": "new file Ucrgm.txt", "answer": "Creating Ucrgm.txt. [[newfile D:/Ucrgm.txt]]"}
+{"prompt": "start about this device", "answer": "Opening System Info. [[open System Info]]"}
+{"prompt": "please open run dialog", "answer": "Okay, launching Run. [[open Run]]"}
+{"prompt": "new folder Maps", "answer": "Creating the folder Maps. [[mkdir D:/Maps]]"}
+{"prompt": "create a text file named Cats on c", "answer": "Creating Cats.txt. [[newfile C:/Cats.txt]]"}
+{"prompt": "hide all windows", "answer": "Showing the desktop. [[desktop]]"}
+{"prompt": "open internal drive", "answer": "Opening internal drive. [[folder C:/]]"}
+{"prompt": "show me live tv", "answer": "Opening Internet TV. [[open Internet TV]]"}
+{"prompt": "turn off", "answer": "I'll shut the device down after you confirm. [[shutdown]]"}
+{"prompt": "make a folder called Recipes on the sd card", "answer": "Creating the folder Recipes. [[mkdir D:/Recipes]]"}
+{"prompt": "can you open assistant", "answer": "Opening AI Assistant. [[open AI Assistant]]"}
+{"prompt": "look up fat32 format", "answer": "Searching the web for fat32 format. [[search fat32 format]]"}
+{"prompt": "please open pdf reader", "answer": "Opening PDF Viewer. [[open PDF Viewer]]"}
+{"prompt": "go to trash", "answer": "Okay, launching Recycle Bin. [[open Recycle Bin]]"}
+{"prompt": "make a folder called Sevscvfm", "answer": "Creating the folder Sevscvfm. [[mkdir D:/Sevscvfm]]"}
+{"prompt": "go to sleep", "answer": "I'll shut the device down after you confirm. [[shutdown]]"}
+{"prompt": "browse the sd card root", "answer": "Opening the sd card root. [[folder D:/]]"}
+{"prompt": "mkdir Photos 2026 on the sd card", "answer": "Creating the folder Photos 2026. [[mkdir D:/Photos 2026]]"}
+{"prompt": "new file Utgc.txt on the c drive", "answer": "Creating Utgc.txt. [[newfile C:/Utgc.txt]]"}
+{"prompt": "please open music player", "answer": "Opening Music. [[open Music]]"}
+{"prompt": "show me command prompt", "answer": "Opening Command Prompt. [[open Command Prompt]]"}
+{"prompt": "launch taskmgr", "answer": "Sure, opening Task Manager. [[open Task Manager]]"}
+{"prompt": "run minesweeper", "answer": "Okay, launching Minesweeper. [[open Minesweeper]]"}
+{"prompt": "can you open snake", "answer": "Opening Snake. [[open Snake]]"}
+{"prompt": "run live tv", "answer": "Here is Internet TV. [[open Internet TV]]"}
+{"prompt": "launch computer", "answer": "Here is Computer. [[open Computer]]"}
+{"prompt": "I want to use snake game", "answer": "Okay, launching Snake. [[open Snake]]"}
+{"prompt": "run zip files", "answer": "Okay, launching Zip Viewer. [[open Zip Viewer]]"}
+{"prompt": "go to dlna", "answer": "Opening Media Server. [[open Media Server]]"}
+{"prompt": "launch music player", "answer": "Okay, launching Music. [[open Music]]"}
+{"prompt": "please open calc", "answer": "Here is Calculator. [[open Calculator]]"}
+{"prompt": "run power plan", "answer": "Here is Power Options. [[open Power Options]]"}
+{"prompt": "create a folder named Ldehyg on the c drive", "answer": "Creating the folder Ldehyg. [[mkdir C:/Ldehyg]]"}
+{"prompt": "go to settings", "answer": "Sure, opening Settings. [[open Settings]]"}
+{"prompt": "go to logs", "answer": "Sure, opening Event Viewer. [[open Event Viewer]]"}
+{"prompt": "open the settings", "answer": "Okay, launching Settings. [[open Settings]]"}
+{"prompt": "go to the sd card root", "answer": "Opening the sd card root. [[folder D:/]]"}
+{"prompt": "show me mahjong", "answer": "Opening Mahjong. [[open Mahjong]]"}
+{"prompt": "create a folder named Lyrfelj on the sd card", "answer": "Creating the folder Lyrfelj. [[mkdir D:/Lyrfelj]]"}
+{"prompt": "make a file called Vmct.txt on c", "answer": "Creating Vmct.txt. [[newfile C:/Vmct.txt]]"}
+{"prompt": "bring up system information", "answer": "Okay, launching System Info. [[open System Info]]"}
+{"prompt": "create a folder named Rfcd", "answer": "Creating the folder Rfcd. [[mkdir D:/Rfcd]]"}
+{"prompt": "open deleted files", "answer": "Okay, launching Recycle Bin. [[open Recycle Bin]]"}
+{"prompt": "please open trash", "answer": "Here is Recycle Bin. [[open Recycle Bin]]"}
+{"prompt": "can you open personalize", "answer": "Okay, launching Settings. [[open Settings]]"}
+{"prompt": "pull up power plan", "answer": "Okay, launching Power Options. [[open Power Options]]"}
+{"prompt": "bring up run", "answer": "Opening Run. [[open Run]]"}
+{"prompt": "open the clear browser", "answer": "Okay, launching Clear Browser. [[open Clear Browser]]"}
+{"prompt": "can you open control panel", "answer": "Sure, opening Settings. [[open Settings]]"}
+{"prompt": "launch console", "answer": "Sure, opening Command Prompt. [[open Command Prompt]]"}
