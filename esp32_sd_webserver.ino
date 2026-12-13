@@ -369,7 +369,7 @@ SemaphoreHandle_t g_camMutex = nullptr;
 // you intend to publish as an update.
 #define FW_NAME "Espressif O.S"
 #define FW_EDITION "Mobile"
-#define FW_VERSION "1.00.00"
+#define FW_VERSION "1.01.00"
 
 // ---------------------------------------------------------------------------
 // Pin configuration -- runtime-adjustable (Settings > System > Hardware) when
@@ -27232,7 +27232,7 @@ String radarrRootFolder = "";        // a root folder path Radarr itself already
 // publisher tool always re-publishes to this exact tag/filename on every
 // build, so the URL itself never needs to change between versions --
 // only what it points to does.
-#define UPDATE_MANIFEST_URL "https://github.com/connorac2013-tech/windows-sim/releases/download/sdserver-latest/manifest.json"
+#define UPDATE_MANIFEST_URL "https://raw.githubusercontent.com/connorac2013-tech/Espressif-O.S/main/manifest.json"
 String g_updateManifestUrl = UPDATE_MANIFEST_URL;
 String g_updateLastCheckedUrl = ""; // the download url from the last successful check, so Install can be called with no args
 
