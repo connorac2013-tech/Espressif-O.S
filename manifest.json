@@ -1,1 +1,1 @@
-{"version":"1.02.03","url":"https://raw.githubusercontent.com/connorac2013-tech/Espressif-O.S/main/firmware.bin","notes":"Camera: shows the driver's own error log in Security. Sound Browse fix."}
+{"version":"1.02.05","url":"https://raw.githubusercontent.com/connorac2013-tech/Espressif-O.S/main/firmware.bin","notes":"Device Manager detects real hardware (SD card maker/capacity/type, camera sensor ID, I2C devices), unknown devices get a warning icon, per-device event log and Update/Uninstall driver. Camera driver log shown in Security."}
