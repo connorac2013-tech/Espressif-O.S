@@ -1,1 +1,1 @@
-{"version":"1.02.02","url":"https://raw.githubusercontent.com/connorac2013-tech/Espressif-O.S/main/firmware.bin","notes":"Fix: choosing a new sound file with Browse now takes effect every time (stale cached copy cleared)."}
+{"version":"1.02.03","url":"https://raw.githubusercontent.com/connorac2013-tech/Espressif-O.S/main/firmware.bin","notes":"Camera: shows the driver's own error log in Security. Sound Browse fix."}
