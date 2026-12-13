@@ -1,1 +1,1 @@
-{"version":"1.02.10","url":"https://raw.githubusercontent.com/connorac2013-tech/Espressif-O.S/main/firmware.bin","notes":"Disk Management: Repair Volume (no formatting). Warning boxes play the exclamation sound. Camera: frees a virtual-filesystem slot before starting the CSI driver and logs the first attempt."}
+{"version":"1.02.11","url":"https://raw.githubusercontent.com/connorac2013-tech/Espressif-O.S/main/firmware.bin","notes":"Security camera shows live MIPI frames; No frame yet is a critical stop box"}
