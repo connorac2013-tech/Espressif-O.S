@@ -1,0 +1,381 @@
+{"prompt": "What is this project?", "answer": "This is Espressif OS - an ESP32 SD Card File-Server Desktop. It serves a Windows 7 style web UI from the ESP32."}
+{"prompt": "what is this project?", "answer": "This is Espressif OS - an ESP32 SD Card File-Server Desktop. It serves a Windows 7 style web UI from the ESP32."}
+{"prompt": "guff what is this project?", "answer": "This is Espressif OS - an ESP32 SD Card File-Server Desktop. It serves a Windows 7 style web UI from the ESP32."}
+{"prompt": "What libraries does it use?", "answer": "Only core libraries - WiFi, WebServer, SD, SPI, Preferences, HTTPClient, WiFiClientSecure, ESPmDNS. No AsyncWebServer, no ArduinoJson, no SdFat."}
+{"prompt": "what libraries does it use?", "answer": "Only core libraries - WiFi, WebServer, SD, SPI, Preferences, HTTPClient, WiFiClientSecure, ESPmDNS. No AsyncWebServer, no ArduinoJson, no SdFat."}
+{"prompt": "guff what libraries does it use?", "answer": "Only core libraries - WiFi, WebServer, SD, SPI, Preferences, HTTPClient, WiFiClientSecure, ESPmDNS. No AsyncWebServer, no ArduinoJson, no SdFat."}
+{"prompt": "What does the UI look like?", "answer": "A Linux / Windows 7 styled desktop UI, with HTML CSS JS embedded as string constants in the sketch."}
+{"prompt": "what does the ui look like?", "answer": "A Linux / Windows 7 styled desktop UI, with HTML CSS JS embedded as string constants in the sketch."}
+{"prompt": "guff what does the ui look like?", "answer": "A Linux / Windows 7 styled desktop UI, with HTML CSS JS embedded as string constants in the sketch."}
+{"prompt": "What is the SD wiring?", "answer": "SD CS to GPIO 5, MOSI to GPIO 23, MISO to GPIO 19, SCK to GPIO 18."}
+{"prompt": "what is the sd wiring?", "answer": "SD CS to GPIO 5, MOSI to GPIO 23, MISO to GPIO 19, SCK to GPIO 18."}
+{"prompt": "guff what is the sd wiring?", "answer": "SD CS to GPIO 5, MOSI to GPIO 23, MISO to GPIO 19, SCK to GPIO 18."}
+{"prompt": "How do I open the file browser?", "answer": "Open / or /index.html - it has file browser, upload, download, delete, rename, mkdir on the SD card."}
+{"prompt": "how do i open the file browser?", "answer": "Open / or /index.html - it has file browser, upload, download, delete, rename, mkdir on the SD card."}
+{"prompt": "guff how do i open the file browser?", "answer": "Open / or /index.html - it has file browser, upload, download, delete, rename, mkdir on the SD card."}
+{"prompt": "What is Task Manager?", "answer": "Task Manager shows the real FreeRTOS task list plus heap and CPU stats."}
+{"prompt": "what is task manager?", "answer": "Task Manager shows the real FreeRTOS task list plus heap and CPU stats."}
+{"prompt": "guff what is task manager?", "answer": "Task Manager shows the real FreeRTOS task list plus heap and CPU stats."}
+{"prompt": "What is Disk Management?", "answer": "Disk Management shows capacity info and can format the card to FAT32."}
+{"prompt": "what is disk management?", "answer": "Disk Management shows capacity info and can format the card to FAT32."}
+{"prompt": "guff what is disk management?", "answer": "Disk Management shows capacity info and can format the card to FAT32."}
+{"prompt": "Can it format to NTFS?", "answer": "No. NTFS is refused. It formats FAT32 only. FAT16 is also not implemented."}
+{"prompt": "can it format to ntfs?", "answer": "No. NTFS is refused. It formats FAT32 only. FAT16 is also not implemented."}
+{"prompt": "guff can it format to ntfs?", "answer": "No. NTFS is refused. It formats FAT32 only. FAT16 is also not implemented."}
+{"prompt": "Can it format to FAT16?", "answer": "No, FAT32 only."}
+{"prompt": "can it format to fat16?", "answer": "No, FAT32 only."}
+{"prompt": "guff can it format to fat16?", "answer": "No, FAT32 only."}
+{"prompt": "How does formatting work?", "answer": "It talks raw SPI to the SD card - CMD0 CMD8 ACMD41 CMD58 CMD9 CMD24 - and writes a FAT32 boot sector, FSInfo, and FAT tables per Microsoft fatgen103 spec."}
+{"prompt": "how does formatting work?", "answer": "It talks raw SPI to the SD card - CMD0 CMD8 ACMD41 CMD58 CMD9 CMD24 - and writes a FAT32 boot sector, FSInfo, and FAT tables per Microsoft fatgen103 spec."}
+{"prompt": "guff how does formatting work?", "answer": "It talks raw SPI to the SD card - CMD0 CMD8 ACMD41 CMD58 CMD9 CMD24 - and writes a FAT32 boot sector, FSInfo, and FAT tables per Microsoft fatgen103 spec."}
+{"prompt": "Can it run .elf files?", "answer": "No. Stock ESP32 has no MMU, no dynamic linker, no POSIX loader, so .elf support is not possible. Games are JS instead."}
+{"prompt": "can it run .elf files?", "answer": "No. Stock ESP32 has no MMU, no dynamic linker, no POSIX loader, so .elf support is not possible. Games are JS instead."}
+{"prompt": "guff can it run .elf files?", "answer": "No. Stock ESP32 has no MMU, no dynamic linker, no POSIX loader, so .elf support is not possible. Games are JS instead."}
+{"prompt": "What games are included?", "answer": "Two JS canvas mini-games - Snake and Breakout."}
+{"prompt": "what games are included?", "answer": "Two JS canvas mini-games - Snake and Breakout."}
+{"prompt": "guff what games are included?", "answer": "Two JS canvas mini-games - Snake and Breakout."}
+{"prompt": "What is the Browser app?", "answer": "A lightweight in-device Browser - a proxied text and HTML reader."}
+{"prompt": "what is the browser app?", "answer": "A lightweight in-device Browser - a proxied text and HTML reader."}
+{"prompt": "guff what is the browser app?", "answer": "A lightweight in-device Browser - a proxied text and HTML reader."}
+{"prompt": "What is C: drive?", "answer": "C: is normally LittleFS, but if you use a partition scheme with FAT and no LittleFS, C: is backed by FFat instead."}
+{"prompt": "what is c: drive?", "answer": "C: is normally LittleFS, but if you use a partition scheme with FAT and no LittleFS, C: is backed by FFat instead."}
+{"prompt": "guff what is c: drive?", "answer": "C: is normally LittleFS, but if you use a partition scheme with FAT and no LittleFS, C: is backed by FFat instead."}
+{"prompt": "What is setupWiFi?", "answer": "setupWiFi connects to saved WiFi, or starts AP mode if no WiFi is saved."}
+{"prompt": "what is setupwifi?", "answer": "setupWiFi connects to saved WiFi, or starts AP mode if no WiFi is saved."}
+{"prompt": "guff what is setupwifi?", "answer": "setupWiFi connects to saved WiFi, or starts AP mode if no WiFi is saved."}
+{"prompt": "What is startAP?", "answer": "startAP starts the ESP32 as an access point so you can connect and set WiFi."}
+{"prompt": "what is startap?", "answer": "startAP starts the ESP32 as an access point so you can connect and set WiFi."}
+{"prompt": "guff what is startap?", "answer": "startAP starts the ESP32 as an access point so you can connect and set WiFi."}
+{"prompt": "What is setupMDNS?", "answer": "setupMDNS sets up mDNS so you can open the device by hostname instead of IP."}
+{"prompt": "what is setupmdns?", "answer": "setupMDNS sets up mDNS so you can open the device by hostname instead of IP."}
+{"prompt": "guff what is setupmdns?", "answer": "setupMDNS sets up mDNS so you can open the device by hostname instead of IP."}
+{"prompt": "What is setupOta?", "answer": "setupOta enables wireless upload from Arduino IDE via ArduinoOTA."}
+{"prompt": "what is setupota?", "answer": "setupOta enables wireless upload from Arduino IDE via ArduinoOTA."}
+{"prompt": "guff what is setupota?", "answer": "setupOta enables wireless upload from Arduino IDE via ArduinoOTA."}
+{"prompt": "What is the Router Admin?", "answer": "Router Admin at /routeradmin/ - clients, port forward, ACL, firewall, adblock, domains, identity."}
+{"prompt": "what is the router admin?", "answer": "Router Admin at /routeradmin/ - clients, port forward, ACL, firewall, adblock, domains, identity."}
+{"prompt": "guff what is the router admin?", "answer": "Router Admin at /routeradmin/ - clients, port forward, ACL, firewall, adblock, domains, identity."}
+{"prompt": "What is /api/list?", "answer": "GET /api/list lists files in a folder on the SD card."}
+{"prompt": "what is /api/list?", "answer": "GET /api/list lists files in a folder on the SD card."}
+{"prompt": "guff what is /api/list?", "answer": "GET /api/list lists files in a folder on the SD card."}
+{"prompt": "What is /api/mkdir?", "answer": "POST /api/mkdir creates a new folder."}
+{"prompt": "what is /api/mkdir?", "answer": "POST /api/mkdir creates a new folder."}
+{"prompt": "guff what is /api/mkdir?", "answer": "POST /api/mkdir creates a new folder."}
+{"prompt": "What is /api/delete?", "answer": "POST /api/delete deletes a file or folder."}
+{"prompt": "what is /api/delete?", "answer": "POST /api/delete deletes a file or folder."}
+{"prompt": "guff what is /api/delete?", "answer": "POST /api/delete deletes a file or folder."}
+{"prompt": "What is /api/rename?", "answer": "POST /api/rename renames a file or folder."}
+{"prompt": "what is /api/rename?", "answer": "POST /api/rename renames a file or folder."}
+{"prompt": "guff what is /api/rename?", "answer": "POST /api/rename renames a file or folder."}
+{"prompt": "What is /api/copy?", "answer": "POST /api/copy copies a file."}
+{"prompt": "what is /api/copy?", "answer": "POST /api/copy copies a file."}
+{"prompt": "guff what is /api/copy?", "answer": "POST /api/copy copies a file."}
+{"prompt": "What is /api/xmove?", "answer": "POST /api/xmove moves a file."}
+{"prompt": "what is /api/xmove?", "answer": "POST /api/xmove moves a file."}
+{"prompt": "guff what is /api/xmove?", "answer": "POST /api/xmove moves a file."}
+{"prompt": "What is the Recycle Bin?", "answer": "Recycle Bin has /api/recyclebin/list, /api/recyclebin/restore, /api/recyclebin/empty."}
+{"prompt": "what is the recycle bin?", "answer": "Recycle Bin has /api/recyclebin/list, /api/recyclebin/restore, /api/recyclebin/empty."}
+{"prompt": "guff what is the recycle bin?", "answer": "Recycle Bin has /api/recyclebin/list, /api/recyclebin/restore, /api/recyclebin/empty."}
+{"prompt": "What is /api/zip/create?", "answer": "POST /api/zip/create creates a zip from files."}
+{"prompt": "what is /api/zip/create?", "answer": "POST /api/zip/create creates a zip from files."}
+{"prompt": "guff what is /api/zip/create?", "answer": "POST /api/zip/create creates a zip from files."}
+{"prompt": "What is /api/zip/extract?", "answer": "POST /api/zip/extract extracts a zip."}
+{"prompt": "what is /api/zip/extract?", "answer": "POST /api/zip/extract extracts a zip."}
+{"prompt": "guff what is /api/zip/extract?", "answer": "POST /api/zip/extract extracts a zip."}
+{"prompt": "What is /api/accounts?", "answer": "Accounts API - login, logout, create, delete, set password, set admin, whoami, elevate."}
+{"prompt": "what is /api/accounts?", "answer": "Accounts API - login, logout, create, delete, set password, set admin, whoami, elevate."}
+{"prompt": "guff what is /api/accounts?", "answer": "Accounts API - login, logout, create, delete, set password, set admin, whoami, elevate."}
+{"prompt": "What is /api/settings?", "answer": "Settings API - WiFi and hostname settings, saved in Preferences."}
+{"prompt": "what is /api/settings?", "answer": "Settings API - WiFi and hostname settings, saved in Preferences."}
+{"prompt": "guff what is /api/settings?", "answer": "Settings API - WiFi and hostname settings, saved in Preferences."}
+{"prompt": "What is /api/wifi/connect?", "answer": "Connects to a WiFi network."}
+{"prompt": "what is /api/wifi/connect?", "answer": "Connects to a WiFi network."}
+{"prompt": "guff what is /api/wifi/connect?", "answer": "Connects to a WiFi network."}
+{"prompt": "What is /api/firewall/status?", "answer": "Shows firewall and NAT status."}
+{"prompt": "what is /api/firewall/status?", "answer": "Shows firewall and NAT status."}
+{"prompt": "guff what is /api/firewall/status?", "answer": "Shows firewall and NAT status."}
+{"prompt": "What is /api/firewall/adblock?", "answer": "Adblock settings - block domains via firewall."}
+{"prompt": "what is /api/firewall/adblock?", "answer": "Adblock settings - block domains via firewall."}
+{"prompt": "guff what is /api/firewall/adblock?", "answer": "Adblock settings - block domains via firewall."}
+{"prompt": "What is /api/rgb?", "answer": "RGB LED control - ledSet, ledFill, ledFade, ledShow, hueToRgb."}
+{"prompt": "what is /api/rgb?", "answer": "RGB LED control - ledSet, ledFill, ledFade, ledShow, hueToRgb."}
+{"prompt": "guff what is /api/rgb?", "answer": "RGB LED control - ledSet, ledFill, ledFade, ledShow, hueToRgb."}
+{"prompt": "What is thermalGuardCheck?", "answer": "thermalGuardCheck checks temperature and throttles if too hot."}
+{"prompt": "what is thermalguardcheck?", "answer": "thermalGuardCheck checks temperature and throttles if too hot."}
+{"prompt": "guff what is thermalguardcheck?", "answer": "thermalGuardCheck checks temperature and throttles if too hot."}
+{"prompt": "What is sdIndexTaskFn?", "answer": "Background task that indexes the SD card recursively - indexSdRecursive."}
+{"prompt": "what is sdindextaskfn?", "answer": "Background task that indexes the SD card recursively - indexSdRecursive."}
+{"prompt": "guff what is sdindextaskfn?", "answer": "Background task that indexes the SD card recursively - indexSdRecursive."}
+{"prompt": "What is /api/sdindex?", "answer": "SD index API - status and results of the SD indexer."}
+{"prompt": "what is /api/sdindex?", "answer": "SD index API - status and results of the SD indexer."}
+{"prompt": "guff what is /api/sdindex?", "answer": "SD index API - status and results of the SD indexer."}
+{"prompt": "What is /api/update/check?", "answer": "Checks for firmware updates."}
+{"prompt": "what is /api/update/check?", "answer": "Checks for firmware updates."}
+{"prompt": "guff what is /api/update/check?", "answer": "Checks for firmware updates."}
+{"prompt": "What is /api/update/install?", "answer": "Installs a firmware update via Update Center."}
+{"prompt": "what is /api/update/install?", "answer": "Installs a firmware update via Update Center."}
+{"prompt": "guff what is /api/update/install?", "answer": "Installs a firmware update via Update Center."}
+{"prompt": "What is /api/fetchurl?", "answer": "Fetches a URL via the ESP32 proxy, with progress at /api/fetchurl/progress."}
+{"prompt": "what is /api/fetchurl?", "answer": "Fetches a URL via the ESP32 proxy, with progress at /api/fetchurl/progress."}
+{"prompt": "guff what is /api/fetchurl?", "answer": "Fetches a URL via the ESP32 proxy, with progress at /api/fetchurl/progress."}
+{"prompt": "What is /api/run/js?", "answer": "Runs JS code on the device."}
+{"prompt": "what is /api/run/js?", "answer": "Runs JS code on the device."}
+{"prompt": "guff what is /api/run/js?", "answer": "Runs JS code on the device."}
+{"prompt": "What is /api/run/vbs?", "answer": "Runs VBS code, poll with /api/run/vbs/poll."}
+{"prompt": "what is /api/run/vbs?", "answer": "Runs VBS code, poll with /api/run/vbs/poll."}
+{"prompt": "guff what is /api/run/vbs?", "answer": "Runs VBS code, poll with /api/run/vbs/poll."}
+{"prompt": "What is /api/pdf/text?", "answer": "Extracts text from a PDF."}
+{"prompt": "what is /api/pdf/text?", "answer": "Extracts text from a PDF."}
+{"prompt": "guff what is /api/pdf/text?", "answer": "Extracts text from a PDF."}
+{"prompt": "What is /api/pdf/rawstreams?", "answer": "Extracts raw streams from a PDF."}
+{"prompt": "what is /api/pdf/rawstreams?", "answer": "Extracts raw streams from a PDF."}
+{"prompt": "guff what is /api/pdf/rawstreams?", "answer": "Extracts raw streams from a PDF."}
+{"prompt": "What is /api/sound/import?", "answer": "Imports a sound file."}
+{"prompt": "what is /api/sound/import?", "answer": "Imports a sound file."}
+{"prompt": "guff what is /api/sound/import?", "answer": "Imports a sound file."}
+{"prompt": "What is /api/hibernate?", "answer": "Hibernate - /api/hibernate and /api/hibernate/clear."}
+{"prompt": "what is /api/hibernate?", "answer": "Hibernate - /api/hibernate and /api/hibernate/clear."}
+{"prompt": "guff what is /api/hibernate?", "answer": "Hibernate - /api/hibernate and /api/hibernate/clear."}
+{"prompt": "What is /api/info?", "answer": "System info - heap, CPU, uptime, SD, WiFi."}
+{"prompt": "what is /api/info?", "answer": "System info - heap, CPU, uptime, SD, WiFi."}
+{"prompt": "guff what is /api/info?", "answer": "System info - heap, CPU, uptime, SD, WiFi."}
+{"prompt": "What is /api/time?", "answer": "Current time from NTP."}
+{"prompt": "what is /api/time?", "answer": "Current time from NTP."}
+{"prompt": "guff what is /api/time?", "answer": "Current time from NTP."}
+{"prompt": "What is /api/sd/remount?", "answer": "Remounts the SD card."}
+{"prompt": "what is /api/sd/remount?", "answer": "Remounts the SD card."}
+{"prompt": "guff what is /api/sd/remount?", "answer": "Remounts the SD card."}
+{"prompt": "What partition scheme should I use?", "answer": "Any default scheme works - the UI is compiled into the sketch as string constants."}
+{"prompt": "what partition scheme should i use?", "answer": "Any default scheme works - the UI is compiled into the sketch as string constants."}
+{"prompt": "guff what partition scheme should i use?", "answer": "Any default scheme works - the UI is compiled into the sketch as string constants."}
+{"prompt": "What board is supported?", "answer": "ESP32 and ESP32-P4. P4 uses SD_MMC, not SPI, because its TF slot is SDMMC SDIO 3.0."}
+{"prompt": "what board is supported?", "answer": "ESP32 and ESP32-P4. P4 uses SD_MMC, not SPI, because its TF slot is SDMMC SDIO 3.0."}
+{"prompt": "guff what board is supported?", "answer": "ESP32 and ESP32-P4. P4 uses SD_MMC, not SPI, because its TF slot is SDMMC SDIO 3.0."}
+{"prompt": "What is SD_IS_MMC?", "answer": "1 on ESP32-P4, 0 on normal ESP32. P4 uses SD_MMC, others use SD over SPI."}
+{"prompt": "what is sd_is_mmc?", "answer": "1 on ESP32-P4, 0 on normal ESP32. P4 uses SD_MMC, others use SD over SPI."}
+{"prompt": "guff what is sd_is_mmc?", "answer": "1 on ESP32-P4, 0 on normal ESP32. P4 uses SD_MMC, others use SD over SPI."}
+{"prompt": "What is portSha256?", "answer": "SHA256 helper for passwords and file hashes."}
+{"prompt": "what is portsha256?", "answer": "SHA256 helper for passwords and file hashes."}
+{"prompt": "guff what is portsha256?", "answer": "SHA256 helper for passwords and file hashes."}
+{"prompt": "What is portAesEncryptBlock?", "answer": "AES encrypt block helper for encrypted state."}
+{"prompt": "what is portaesencryptblock?", "answer": "AES encrypt block helper for encrypted state."}
+{"prompt": "guff what is portaesencryptblock?", "answer": "AES encrypt block helper for encrypted state."}
+{"prompt": "What is loadSettings?", "answer": "Loads settings from Preferences."}
+{"prompt": "what is loadsettings?", "answer": "Loads settings from Preferences."}
+{"prompt": "guff what is loadsettings?", "answer": "Loads settings from Preferences."}
+{"prompt": "What is saveSettings?", "answer": "Saves settings to Preferences."}
+{"prompt": "what is savesettings?", "answer": "Saves settings to Preferences."}
+{"prompt": "guff what is savesettings?", "answer": "Saves settings to Preferences."}
+{"prompt": "What is loadAccounts?", "answer": "Loads user accounts."}
+{"prompt": "what is loadaccounts?", "answer": "Loads user accounts."}
+{"prompt": "guff what is loadaccounts?", "answer": "Loads user accounts."}
+{"prompt": "What is saveAccounts?", "answer": "Saves user accounts."}
+{"prompt": "what is saveaccounts?", "answer": "Saves user accounts."}
+{"prompt": "guff what is saveaccounts?", "answer": "Saves user accounts."}
+{"prompt": "What is syncEspressifOS?", "answer": "Syncs Espressif OS desktop state."}
+{"prompt": "what is syncespressifos?", "answer": "Syncs Espressif OS desktop state."}
+{"prompt": "guff what is syncespressifos?", "answer": "Syncs Espressif OS desktop state."}
+{"prompt": "What is loadDesktopState?", "answer": "Loads desktop state - windows, wallpaper, layout."}
+{"prompt": "what is loaddesktopstate?", "answer": "Loads desktop state - windows, wallpaper, layout."}
+{"prompt": "guff what is loaddesktopstate?", "answer": "Loads desktop state - windows, wallpaper, layout."}
+{"prompt": "What is saveDesktopState?", "answer": "Saves desktop state."}
+{"prompt": "what is savedesktopstate?", "answer": "Saves desktop state."}
+{"prompt": "guff what is savedesktopstate?", "answer": "Saves desktop state."}
+{"prompt": "What is base64DecodeWriteFile?", "answer": "Decodes base64 and writes it to a file - used for uploads."}
+{"prompt": "what is base64decodewritefile?", "answer": "Decodes base64 and writes it to a file - used for uploads."}
+{"prompt": "guff what is base64decodewritefile?", "answer": "Decodes base64 and writes it to a file - used for uploads."}
+{"prompt": "What is serveUiAsset?", "answer": "Serves UI assets like /style.css and /app.js."}
+{"prompt": "what is serveuiasset?", "answer": "Serves UI assets like /style.css and /app.js."}
+{"prompt": "guff what is serveuiasset?", "answer": "Serves UI assets like /style.css and /app.js."}
+{"prompt": "What is uiLoadToPsram?", "answer": "Loads UI into PSRAM to save RAM."}
+{"prompt": "what is uiloadtopsram?", "answer": "Loads UI into PSRAM to save RAM."}
+{"prompt": "guff what is uiloadtopsram?", "answer": "Loads UI into PSRAM to save RAM."}
+{"prompt": "What is natMaintain?", "answer": "Maintains NAT and port forwarding."}
+{"prompt": "what is natmaintain?", "answer": "Maintains NAT and port forwarding."}
+{"prompt": "guff what is natmaintain?", "answer": "Maintains NAT and port forwarding."}
+{"prompt": "What is dnsRelayLoop?", "answer": "DNS relay for NAT / Internet Sharing AP clients."}
+{"prompt": "what is dnsrelayloop?", "answer": "DNS relay for NAT / Internet Sharing AP clients."}
+{"prompt": "guff what is dnsrelayloop?", "answer": "DNS relay for NAT / Internet Sharing AP clients."}
+{"prompt": "What is applyPortForwardRules?", "answer": "Applies port forward rules."}
+{"prompt": "what is applyportforwardrules?", "answer": "Applies port forward rules."}
+{"prompt": "guff what is applyportforwardrules?", "answer": "Applies port forward rules."}
+{"prompt": "What is clearPortForwardRules?", "answer": "Clears port forward rules."}
+{"prompt": "what is clearportforwardrules?", "answer": "Clears port forward rules."}
+{"prompt": "guff what is clearportforwardrules?", "answer": "Clears port forward rules."}
+{"prompt": "What is onFirewallWifiEvent?", "answer": "Handles firewall WiFi events."}
+{"prompt": "what is onfirewallwifievent?", "answer": "Handles firewall WiFi events."}
+{"prompt": "guff what is onfirewallwifievent?", "answer": "Handles firewall WiFi events."}
+{"prompt": "What is wifiReconnectMaintain?", "answer": "Reconnects WiFi if it drops."}
+{"prompt": "what is wifireconnectmaintain?", "answer": "Reconnects WiFi if it drops."}
+{"prompt": "guff what is wifireconnectmaintain?", "answer": "Reconnects WiFi if it drops."}
+{"prompt": "What is internetCheckMaintain?", "answer": "Checks if internet is reachable."}
+{"prompt": "what is internetcheckmaintain?", "answer": "Checks if internet is reachable."}
+{"prompt": "guff what is internetcheckmaintain?", "answer": "Checks if internet is reachable."}
+{"prompt": "What is ntpRetryCheck?", "answer": "Retries NTP time sync."}
+{"prompt": "what is ntpretrycheck?", "answer": "Retries NTP time sync."}
+{"prompt": "guff what is ntpretrycheck?", "answer": "Retries NTP time sync."}
+{"prompt": "What is sdUnlock?", "answer": "Unlocks the SD card."}
+{"prompt": "what is sdunlock?", "answer": "Unlocks the SD card."}
+{"prompt": "guff what is sdunlock?", "answer": "Unlocks the SD card."}
+{"prompt": "What is thermalCooldownGate?", "answer": "Blocks work while cooling down after thermal throttle."}
+{"prompt": "what is thermalcooldowngate?", "answer": "Blocks work while cooling down after thermal throttle."}
+{"prompt": "guff what is thermalcooldowngate?", "answer": "Blocks work while cooling down after thermal throttle."}
+{"prompt": "What is /watch?", "answer": "Watch page - a watch app in the desktop."}
+{"prompt": "what is /watch?", "answer": "Watch page - a watch app in the desktop."}
+{"prompt": "guff what is /watch?", "answer": "Watch page - a watch app in the desktop."}
+{"prompt": "What is /routeradmin/clients?", "answer": "Lists connected router clients."}
+{"prompt": "what is /routeradmin/clients?", "answer": "Lists connected router clients."}
+{"prompt": "guff what is /routeradmin/clients?", "answer": "Lists connected router clients."}
+{"prompt": "What is /routeradmin/portforward/add?", "answer": "Adds a port forward rule."}
+{"prompt": "what is /routeradmin/portforward/add?", "answer": "Adds a port forward rule."}
+{"prompt": "guff what is /routeradmin/portforward/add?", "answer": "Adds a port forward rule."}
+{"prompt": "What is /routeradmin/acl/add?", "answer": "Adds an ACL rule."}
+{"prompt": "what is /routeradmin/acl/add?", "answer": "Adds an ACL rule."}
+{"prompt": "guff what is /routeradmin/acl/add?", "answer": "Adds an ACL rule."}
+{"prompt": "What is /routeradmin/firewall/domain/add?", "answer": "Adds a blocked domain to firewall."}
+{"prompt": "what is /routeradmin/firewall/domain/add?", "answer": "Adds a blocked domain to firewall."}
+{"prompt": "guff what is /routeradmin/firewall/domain/add?", "answer": "Adds a blocked domain to firewall."}
+{"prompt": "What is hueToRgb?", "answer": "Converts hue to RGB for LED control."}
+{"prompt": "what is huetorgb?", "answer": "Converts hue to RGB for LED control."}
+{"prompt": "guff what is huetorgb?", "answer": "Converts hue to RGB for LED control."}
+{"prompt": "What is ledFade?", "answer": "Fades the RGB LED."}
+{"prompt": "what is ledfade?", "answer": "Fades the RGB LED."}
+{"prompt": "guff what is ledfade?", "answer": "Fades the RGB LED."}
+{"prompt": "What is soundCachePrime?", "answer": "Primes the sound cache."}
+{"prompt": "what is soundcacheprime?", "answer": "Primes the sound cache."}
+{"prompt": "guff what is soundcacheprime?", "answer": "Primes the sound cache."}
+{"prompt": "What is soundCacheDrop?", "answer": "Drops the sound cache."}
+{"prompt": "what is soundcachedrop?", "answer": "Drops the sound cache."}
+{"prompt": "guff what is soundcachedrop?", "answer": "Drops the sound cache."}
+{"prompt": "What is saveFwDomains?", "answer": "Saves firewall domains."}
+{"prompt": "what is savefwdomains?", "answer": "Saves firewall domains."}
+{"prompt": "guff what is savefwdomains?", "answer": "Saves firewall domains."}
+{"prompt": "What is saveAcl?", "answer": "Saves ACL rules."}
+{"prompt": "what is saveacl?", "answer": "Saves ACL rules."}
+{"prompt": "guff what is saveacl?", "answer": "Saves ACL rules."}
+{"prompt": "What is savePfRules?", "answer": "Saves port forward rules."}
+{"prompt": "what is savepfrules?", "answer": "Saves port forward rules."}
+{"prompt": "guff what is savepfrules?", "answer": "Saves port forward rules."}
+{"prompt": "What is applyAccountCustomization?", "answer": "Applies per-account desktop customization."}
+{"prompt": "what is applyaccountcustomization?", "answer": "Applies per-account desktop customization."}
+{"prompt": "guff what is applyaccountcustomization?", "answer": "Applies per-account desktop customization."}
+{"prompt": "What is captureAccountCustomization?", "answer": "Captures per-account desktop customization."}
+{"prompt": "what is captureaccountcustomization?", "answer": "Captures per-account desktop customization."}
+{"prompt": "guff what is captureaccountcustomization?", "answer": "Captures per-account desktop customization."}
+{"prompt": "What is saveActiveCustomization?", "answer": "Saves the active customization."}
+{"prompt": "what is saveactivecustomization?", "answer": "Saves the active customization."}
+{"prompt": "guff what is saveactivecustomization?", "answer": "Saves the active customization."}
+{"prompt": "What is loadEncState?", "answer": "Loads encrypted state."}
+{"prompt": "what is loadencstate?", "answer": "Loads encrypted state."}
+{"prompt": "guff what is loadencstate?", "answer": "Loads encrypted state."}
+{"prompt": "What is /api/radarr/library?", "answer": "Radarr library - movie library integration."}
+{"prompt": "what is /api/radarr/library?", "answer": "Radarr library - movie library integration."}
+{"prompt": "guff what is /api/radarr/library?", "answer": "Radarr library - movie library integration."}
+{"prompt": "What is /api/radarr/lookup?", "answer": "Radarr lookup - search for a movie."}
+{"prompt": "what is /api/radarr/lookup?", "answer": "Radarr lookup - search for a movie."}
+{"prompt": "guff what is /api/radarr/lookup?", "answer": "Radarr lookup - search for a movie."}
+{"prompt": "What is /api/radarr/add?", "answer": "Radarr add - add a movie to Radarr."}
+{"prompt": "what is /api/radarr/add?", "answer": "Radarr add - add a movie to Radarr."}
+{"prompt": "guff what is /api/radarr/add?", "answer": "Radarr add - add a movie to Radarr."}
+{"prompt": "What is /api/soundprefs?", "answer": "Sound preferences."}
+{"prompt": "what is /api/soundprefs?", "answer": "Sound preferences."}
+{"prompt": "guff what is /api/soundprefs?", "answer": "Sound preferences."}
+{"prompt": "What is /api/newfile?", "answer": "Creates a new file."}
+{"prompt": "what is /api/newfile?", "answer": "Creates a new file."}
+{"prompt": "guff what is /api/newfile?", "answer": "Creates a new file."}
+{"prompt": "What is /api/writefile?", "answer": "Writes to a file."}
+{"prompt": "what is /api/writefile?", "answer": "Writes to a file."}
+{"prompt": "guff what is /api/writefile?", "answer": "Writes to a file."}
+{"prompt": "What is /api/newzip?", "answer": "Creates a new zip."}
+{"prompt": "what is /api/newzip?", "answer": "Creates a new zip."}
+{"prompt": "guff what is /api/newzip?", "answer": "Creates a new zip."}
+{"prompt": "What is /api/bootcheck?", "answer": "Boot check - checks boot status."}
+{"prompt": "what is /api/bootcheck?", "answer": "Boot check - checks boot status."}
+{"prompt": "guff what is /api/bootcheck?", "answer": "Boot check - checks boot status."}
+{"prompt": "What is /api/accounts/login?", "answer": "Logs in a user account."}
+{"prompt": "what is /api/accounts/login?", "answer": "Logs in a user account."}
+{"prompt": "guff what is /api/accounts/login?", "answer": "Logs in a user account."}
+{"prompt": "What is /api/accounts/logout?", "answer": "Logs out a user account."}
+{"prompt": "what is /api/accounts/logout?", "answer": "Logs out a user account."}
+{"prompt": "guff what is /api/accounts/logout?", "answer": "Logs out a user account."}
+{"prompt": "What is /api/accounts/elevate?", "answer": "Elevates permissions."}
+{"prompt": "what is /api/accounts/elevate?", "answer": "Elevates permissions."}
+{"prompt": "guff what is /api/accounts/elevate?", "answer": "Elevates permissions."}
+{"prompt": "What is /api/accounts/create?", "answer": "Creates a new account."}
+{"prompt": "what is /api/accounts/create?", "answer": "Creates a new account."}
+{"prompt": "guff what is /api/accounts/create?", "answer": "Creates a new account."}
+{"prompt": "What is /api/accounts/delete?", "answer": "Deletes an account."}
+{"prompt": "what is /api/accounts/delete?", "answer": "Deletes an account."}
+{"prompt": "guff what is /api/accounts/delete?", "answer": "Deletes an account."}
+{"prompt": "What is /api/accounts/setpassword?", "answer": "Sets an account password."}
+{"prompt": "what is /api/accounts/setpassword?", "answer": "Sets an account password."}
+{"prompt": "guff what is /api/accounts/setpassword?", "answer": "Sets an account password."}
+{"prompt": "What is /api/accounts/setadmin?", "answer": "Sets an account as admin."}
+{"prompt": "what is /api/accounts/setadmin?", "answer": "Sets an account as admin."}
+{"prompt": "guff what is /api/accounts/setadmin?", "answer": "Sets an account as admin."}
+{"prompt": "What is /api/accounts/whoami?", "answer": "Returns who is logged in."}
+{"prompt": "what is /api/accounts/whoami?", "answer": "Returns who is logged in."}
+{"prompt": "guff what is /api/accounts/whoami?", "answer": "Returns who is logged in."}
+{"prompt": "What is the main loop?", "answer": "loop() handles WiFi maintain, NAT, thermal, NTP, SD index, and web server."}
+{"prompt": "what is the main loop?", "answer": "loop() handles WiFi maintain, NAT, thermal, NTP, SD index, and web server."}
+{"prompt": "guff what is the main loop?", "answer": "loop() handles WiFi maintain, NAT, thermal, NTP, SD index, and web server."}
+{"prompt": "What is setup()?", "answer": "setup() inits SD, WiFi, mDNS, OTA, routes, and desktop."}
+{"prompt": "what is setup()?", "answer": "setup() inits SD, WiFi, mDNS, OTA, routes, and desktop."}
+{"prompt": "guff what is setup()?", "answer": "setup() inits SD, WiFi, mDNS, OTA, routes, and desktop."}
+{"prompt": "How many partitions can Disk Management make?", "answer": "Up to 4 partitions via MBR - 4 is MBR's hard limit on primary partitions."}
+{"prompt": "how many partitions can disk management make?", "answer": "Up to 4 partitions via MBR - 4 is MBR's hard limit on primary partitions."}
+{"prompt": "guff how many partitions can disk management make?", "answer": "Up to 4 partitions via MBR - 4 is MBR's hard limit on primary partitions."}
+{"prompt": "What is the default partition?", "answer": "One partition spanning the whole card. FAT32 handles up to ~2TB."}
+{"prompt": "what is the default partition?", "answer": "One partition spanning the whole card. FAT32 handles up to ~2TB."}
+{"prompt": "guff what is the default partition?", "answer": "One partition spanning the whole card. FAT32 handles up to ~2TB."}
+{"prompt": "Why does Windows only offer 32GB for FAT32?", "answer": "That is a Windows Format dialog restriction, not a filesystem limit."}
+{"prompt": "why does windows only offer 32gb for fat32?", "answer": "That is a Windows Format dialog restriction, not a filesystem limit."}
+{"prompt": "guff why does windows only offer 32gb for fat32?", "answer": "That is a Windows Format dialog restriction, not a filesystem limit."}
+{"prompt": "What is FAT32 FSInfo?", "answer": "FSInfo sector stores free cluster count for FAT32."}
+{"prompt": "what is fat32 fsinfo?", "answer": "FSInfo sector stores free cluster count for FAT32."}
+{"prompt": "guff what is fat32 fsinfo?", "answer": "FSInfo sector stores free cluster count for FAT32."}
+{"prompt": "What is MBR?", "answer": "Master Boot Record - holds the partition table, up to 4 primary partitions."}
+{"prompt": "what is mbr?", "answer": "Master Boot Record - holds the partition table, up to 4 primary partitions."}
+{"prompt": "guff what is mbr?", "answer": "Master Boot Record - holds the partition table, up to 4 primary partitions."}
+{"prompt": "What is LittleFS?", "answer": "LittleFS is the C: filesystem on normal partition schemes."}
+{"prompt": "what is littlefs?", "answer": "LittleFS is the C: filesystem on normal partition schemes."}
+{"prompt": "guff what is littlefs?", "answer": "LittleFS is the C: filesystem on normal partition schemes."}
+{"prompt": "What is FFat?", "answer": "FFat is the C: filesystem when using a FAT data partition scheme."}
+{"prompt": "what is ffat?", "answer": "FFat is the C: filesystem when using a FAT data partition scheme."}
+{"prompt": "guff what is ffat?", "answer": "FFat is the C: filesystem when using a FAT data partition scheme."}
+{"prompt": "What is Preferences?", "answer": "Preferences is ESP32 NVS storage for settings and accounts."}
+{"prompt": "what is preferences?", "answer": "Preferences is ESP32 NVS storage for settings and accounts."}
+{"prompt": "guff what is preferences?", "answer": "Preferences is ESP32 NVS storage for settings and accounts."}
+{"prompt": "What is ESPmDNS?", "answer": "ESPmDNS lets you open the device by name like espressif.local."}
+{"prompt": "what is espmdns?", "answer": "ESPmDNS lets you open the device by name like espressif.local."}
+{"prompt": "guff what is espmdns?", "answer": "ESPmDNS lets you open the device by name like espressif.local."}
+{"prompt": "What is ArduinoOTA?", "answer": "ArduinoOTA lets you upload wirelessly from Arduino IDE."}
+{"prompt": "what is arduinoota?", "answer": "ArduinoOTA lets you upload wirelessly from Arduino IDE."}
+{"prompt": "guff what is arduinoota?", "answer": "ArduinoOTA lets you upload wirelessly from Arduino IDE."}
+{"prompt": "What is Update.h?", "answer": "Update.h is the OTA Update Center - installs firmware updates."}
+{"prompt": "what is update.h?", "answer": "Update.h is the OTA Update Center - installs firmware updates."}
+{"prompt": "guff what is update.h?", "answer": "Update.h is the OTA Update Center - installs firmware updates."}
+{"prompt": "What is WiFiClientSecure?", "answer": "WiFiClientSecure is HTTPS client for fetchurl and updates."}
+{"prompt": "what is wificlientsecure?", "answer": "WiFiClientSecure is HTTPS client for fetchurl and updates."}
+{"prompt": "guff what is wificlientsecure?", "answer": "WiFiClientSecure is HTTPS client for fetchurl and updates."}
+{"prompt": "What is HTTPClient?", "answer": "HTTPClient is HTTP client for fetchurl and update check."}
+{"prompt": "what is httpclient?", "answer": "HTTPClient is HTTP client for fetchurl and update check."}
+{"prompt": "guff what is httpclient?", "answer": "HTTPClient is HTTP client for fetchurl and update check."}
+{"prompt": "What is WebServer?", "answer": "WebServer is the HTTP server for the desktop UI and API."}
+{"prompt": "what is webserver?", "answer": "WebServer is the HTTP server for the desktop UI and API."}
+{"prompt": "guff what is webserver?", "answer": "WebServer is the HTTP server for the desktop UI and API."}
+{"prompt": "What is SPI?", "answer": "SPI is the bus for the SD card - MOSI 23, MISO 19, SCK 18, CS 5."}
+{"prompt": "what is spi?", "answer": "SPI is the bus for the SD card - MOSI 23, MISO 19, SCK 18, CS 5."}
+{"prompt": "guff what is spi?", "answer": "SPI is the bus for the SD card - MOSI 23, MISO 19, SCK 18, CS 5."}
+{"prompt": "What is FreeRTOS?", "answer": "FreeRTOS is the ESP32 RTOS - Task Manager shows its task list."}
+{"prompt": "what is freertos?", "answer": "FreeRTOS is the ESP32 RTOS - Task Manager shows its task list."}
+{"prompt": "guff what is freertos?", "answer": "FreeRTOS is the ESP32 RTOS - Task Manager shows its task list."}
+{"prompt": "Hey guff", "answer": "Yo what u want - I know this whole Espressif OS project."}
+{"prompt": "hey guff", "answer": "Yo what u want - I know this whole Espressif OS project."}
+{"prompt": "guff hey guff", "answer": "Yo what u want - I know this whole Espressif OS project."}
+{"prompt": "Who are you?", "answer": "I am GUFF - ESP Assistant 7.5M, trained on your Espressif OS code. Ask me about the file server, router, or desktop."}
+{"prompt": "who are you?", "answer": "I am GUFF - ESP Assistant 7.5M, trained on your Espressif OS code. Ask me about the file server, router, or desktop."}
+{"prompt": "guff who are you?", "answer": "I am GUFF - ESP Assistant 7.5M, trained on your Espressif OS code. Ask me about the file server, router, or desktop."}
+{"prompt": "What can you do?", "answer": "I can answer questions about your ESP32 code - routes, SD wiring, FAT32 format, accounts, firewall, RGB, games, and more."}
+{"prompt": "what can you do?", "answer": "I can answer questions about your ESP32 code - routes, SD wiring, FAT32 format, accounts, firewall, RGB, games, and more."}
+{"prompt": "guff what can you do?", "answer": "I can answer questions about your ESP32 code - routes, SD wiring, FAT32 format, accounts, firewall, RGB, games, and more."}
