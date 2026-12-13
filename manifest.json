@@ -1,1 +1,1 @@
-{"version":"1.02.12","url":"https://raw.githubusercontent.com/connorac2013-tech/Espressif-O.S/main/firmware.bin","notes":"Security camera defaults to the small fast size"}
+{"version":"1.02.13","url":"https://raw.githubusercontent.com/connorac2013-tech/Espressif-O.S/main/firmware.bin","notes":"Security camera: hardware JPEG encoding for much faster live view"}
