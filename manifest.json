@@ -1,1 +1,1 @@
-{"version":"1.01.00","url":"https://raw.githubusercontent.com/connorac2013-tech/Espressif-O.S/main/firmware.bin","notes":"AI Assistant app (model downloads itself into PSRAM), logo Start button, disk partitions, multi-select and drag-move, hibernate JSON."}
+{"version":"1.02.00","url":"https://raw.githubusercontent.com/connorac2013-tech/Espressif-O.S/main/firmware.bin","notes":"Camera (MIPI-CSI) fix for the Security app, shrink a whole-card SD volume in place, change drive letter and rename volumes, quieter warning boxes."}
