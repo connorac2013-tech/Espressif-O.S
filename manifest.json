@@ -1,1 +1,1 @@
-{"version":"1.02.21","url":"https://raw.githubusercontent.com/connorac2013-tech/Espressif-O.S/main/firmware.bin","notes":"Factory Reset in Settings (wipes accounts, settings, C: and SD); C3 USB fix"}
+{"version":"1.02.23","url":"https://raw.githubusercontent.com/connorac2013-tech/Espressif-O.S/main/firmware.bin","notes":"All SD partitions now show as drives in My Computer (E: etc. mount and browse); D: shows its own size instead of the whole card"}
