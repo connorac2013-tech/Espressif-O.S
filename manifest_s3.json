@@ -1,1 +1,1 @@
-{"version":"1.02.24","url":"https://raw.githubusercontent.com/connorac2013-tech/Espressif-O.S/main/firmware_s3.bin","notes":"NAS app (share a drive, NAS connections), shrink volume with file move/any MB/FAT16, E: root and sidebar fixes, D: size fix, sound settings saved on C:, Task Manager search"}
+{"version":"1.02.28","url":"https://raw.githubusercontent.com/connorac2013-tech/Espressif-O.S/main/firmware_s3.bin","notes":"Windows 7 style dialogs and buttons; S3 now has the PSRAM browser and sound cache (no AI)"}
