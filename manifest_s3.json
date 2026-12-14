@@ -1,1 +1,1 @@
-{"version":"1.02.28","url":"https://raw.githubusercontent.com/connorac2013-tech/Espressif-O.S/main/firmware_s3.bin","notes":"Windows 7 style dialogs and buttons; S3 now has the PSRAM browser and sound cache (no AI)"}
+{"version":"1.02.29","url":"https://raw.githubusercontent.com/connorac2013-tech/Espressif-O.S/main/firmware_s3.bin","notes":"Win7 dialogs; drive names saved on device; Properties pie chart; Aero folder picker; update result check"}
