@@ -1,1 +1,1 @@
-{"version":"1.02.20","url":"https://raw.githubusercontent.com/connorac2013-tech/Espressif-O.S/main/firmware_c3.bin","notes":"C3: SD off + pins off USB GPIO18/19 so USB stays up, two-stage updater install"}
+{"version":"1.02.21","url":"https://raw.githubusercontent.com/connorac2013-tech/Espressif-O.S/main/firmware_c3.bin","notes":"Factory Reset in Settings (wipes accounts, settings, C: and SD); C3 USB fix"}
