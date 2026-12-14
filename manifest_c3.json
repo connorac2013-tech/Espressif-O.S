@@ -1,1 +1,1 @@
-{"version":"1.02.19","url":"https://raw.githubusercontent.com/connorac2013-tech/Espressif-O.S/main/firmware_c3.bin","notes":"C3: two-stage updater install, USB CDC on boot enabled, Compress on C:"}
+{"version":"1.02.20","url":"https://raw.githubusercontent.com/connorac2013-tech/Espressif-O.S/main/firmware_c3.bin","notes":"C3: SD off + pins off USB GPIO18/19 so USB stays up, two-stage updater install"}
