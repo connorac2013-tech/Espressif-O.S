@@ -1,1 +1,1 @@
-{"version": "1.02.18", "url": "https://raw.githubusercontent.com/connorac2013-tech/Espressif-O.S/main/firmware_wroom.bin", "notes": "Compress now works on the internal drive (C:) as well as the SD card; failed compress shows an error."}
+{"version":"1.02.21","url":"https://raw.githubusercontent.com/connorac2013-tech/Espressif-O.S/main/firmware_wroom.bin","notes":"Factory Reset in Settings (wipes accounts, settings, C: and SD); C3 USB fix"}
