@@ -1,1 +1,1 @@
-{"version":"1.02.21","url":"https://raw.githubusercontent.com/connorac2013-tech/Espressif-O.S/main/firmware_c3.bin","notes":"Factory Reset in Settings (wipes accounts, settings, C: and SD); C3 USB fix"}
+{"version":"1.02.24","url":"https://raw.githubusercontent.com/connorac2013-tech/Espressif-O.S/main/firmware_c3.bin","notes":"NAS app (share a drive, NAS connections), shrink volume with file move/any MB/FAT16, E: root and sidebar fixes, D: size fix, sound settings saved on C:, Task Manager search"}
