@@ -1,1 +1,1 @@
-{"version":"1.02.31","url":"https://raw.githubusercontent.com/connorac2013-tech/Espressif-O.S/main/firmware_c3.bin","notes":"NAS uploads now save in the shared folder; Win7 dialogs; drive names saved on device; Properties pie chart; Aero folder picker"}
+{"version":"1.02.32","url":"https://raw.githubusercontent.com/connorac2013-tech/Espressif-O.S/main/firmware_c3.bin","notes":"Update check works when memory is low (manifest fetched at boot)"}
