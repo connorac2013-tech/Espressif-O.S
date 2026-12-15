@@ -1,1 +1,1 @@
-{"version":"1.02.33","url":"https://raw.githubusercontent.com/connorac2013-tech/Espressif-O.S/main/firmware_wroom.bin","notes":"Sounds can be chosen from a NAS drive; update check works when memory is low"}
+{"version":"1.02.36","url":"https://raw.githubusercontent.com/connorac2013-tech/Espressif-O.S/main/firmware_wroom.bin","notes":"Task Manager: network graph, SRAM and PSRAM usage"}
