@@ -1,1 +1,1 @@
-{"version":"1.02.33","url":"https://raw.githubusercontent.com/connorac2013-tech/Espressif-O.S/main/firmware.bin","notes":"Sounds can be chosen from a NAS drive; update check works when memory is low"}
+{"version":"1.02.34","url":"https://raw.githubusercontent.com/connorac2013-tech/Espressif-O.S/main/firmware.bin","notes":"Camera: OV5647 sensor support on the P4 (Freenove CSI driver)"}
