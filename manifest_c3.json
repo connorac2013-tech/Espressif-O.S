@@ -1,1 +1,1 @@
-{"version":"1.02.32","url":"https://raw.githubusercontent.com/connorac2013-tech/Espressif-O.S/main/firmware_c3.bin","notes":"Update check works when memory is low (manifest fetched at boot)"}
+{"version":"1.02.33","url":"https://raw.githubusercontent.com/connorac2013-tech/Espressif-O.S/main/firmware_c3.bin","notes":"Sounds can be chosen from a NAS drive; update check works when memory is low"}
