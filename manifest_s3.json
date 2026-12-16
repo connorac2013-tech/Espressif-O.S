@@ -1,1 +1,1 @@
-{"version":"1.02.47","url":"https://raw.githubusercontent.com/connorac2013-tech/Espressif-O.S/main/firmware_s3.bin","notes":"NAS fixes: device-side sound copy, Clear Browser mDNS+gzip, Computer window wait, media drives, updater log"}
+{"version":"1.02.49","url":"https://raw.githubusercontent.com/connorac2013-tech/Espressif-O.S/main/firmware_s3.bin","notes":"Profile picture saves to D then NAS; Update Center critical-stop dialogs"}
