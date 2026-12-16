@@ -1,1 +1,1 @@
-{"version":"1.02.36","url":"https://raw.githubusercontent.com/connorac2013-tech/Espressif-O.S/main/firmware_c3.bin","notes":"Task Manager: network graph and SRAM usage"}
+{"version":"1.02.39","url":"https://raw.githubusercontent.com/connorac2013-tech/Espressif-O.S/main/firmware_c3.bin","notes":"NAS device to device, cmd drives, VBS memory fix, transfers yield to the UI, clearer C3 install errors"}
