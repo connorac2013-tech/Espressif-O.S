@@ -1,1 +1,1 @@
-{"version":"1.02.39","url":"https://raw.githubusercontent.com/connorac2013-tech/Espressif-O.S/main/firmware.bin","notes":"NAS device to device, cmd drives, VBS memory fix, transfers yield to the UI, clearer C3 install errors"}
+{"version":"1.02.40","url":"https://raw.githubusercontent.com/connorac2013-tech/Espressif-O.S/main/firmware.bin","notes":"Camera detect order fix, update check no longer serves a stale manifest"}
