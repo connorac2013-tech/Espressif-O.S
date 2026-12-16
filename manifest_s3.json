@@ -1,1 +1,1 @@
-{"version":"1.02.38","url":"https://raw.githubusercontent.com/connorac2013-tech/Espressif-O.S/main/firmware_s3.bin","notes":"NAS device to device, cmd drives, VBS retry, transfers yield to the UI, clearer C3 install errors"}
+{"version":"1.02.39","url":"https://raw.githubusercontent.com/connorac2013-tech/Espressif-O.S/main/firmware_s3.bin","notes":"NAS device to device, cmd drives, VBS memory fix, transfers yield to the UI, clearer C3 install errors"}
