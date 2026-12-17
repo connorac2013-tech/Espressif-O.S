@@ -1,1 +1,1 @@
-{"version":"1.02.53","url":"https://raw.githubusercontent.com/connorac2013-tech/Espressif-O.S/main/firmware.bin","notes":"P4 serves C3 firmware over its access point for offline C3 installs"}
+{"version":"1.02.54","url":"https://raw.githubusercontent.com/connorac2013-tech/Espressif-O.S/main/firmware.bin","notes":"Board enrollment of saved Wi-Fi for new C3s"}
