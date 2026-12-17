@@ -1,1 +1,1 @@
-{"version":"1.02.61","url":"https://raw.githubusercontent.com/connorac2013-tech/Espressif-O.S/main/firmware.bin","notes":"Camera: frees more virtual file system slots so /dev/video0 can register"}
+{"version":"1.02.62","url":"https://raw.githubusercontent.com/connorac2013-tech/Espressif-O.S/main/firmware.bin","notes":"Device Manager icons and warning/critical status; camera diagnostics"}
