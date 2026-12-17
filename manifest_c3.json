@@ -1,1 +1,1 @@
-{"version":"1.02.60","url":"https://raw.githubusercontent.com/connorac2013-tech/Espressif-O.S/main/firmware_c3.bin","notes":"Import restores account pictures and wallpapers on boards without an SD card"}
+{"version":"1.02.61","url":"https://raw.githubusercontent.com/connorac2013-tech/Espressif-O.S/main/firmware_c3.bin","notes":"Camera fix (P4); C3 same as 1.02.60"}
