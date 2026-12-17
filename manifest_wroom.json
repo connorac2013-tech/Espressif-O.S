@@ -1,1 +1,1 @@
-{"version":"1.02.50","url":"https://raw.githubusercontent.com/connorac2013-tech/Espressif-O.S/main/firmware_wroom.bin","notes":"Export and Import Settings (.set file) in Settings"}
+{"version":"1.02.51","url":"https://raw.githubusercontent.com/connorac2013-tech/Espressif-O.S/main/firmware_wroom.bin","notes":"Settings export shows a transfer box; import retries and reports why it fails"}
