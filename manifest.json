@@ -1,1 +1,1 @@
-{"version":"1.02.56","url":"https://raw.githubusercontent.com/connorac2013-tech/Espressif-O.S/main/firmware.bin","notes":"Settings file now also carries wallpapers, accounts and account pictures; network drive option in Import/Export."}
+{"version":"1.02.58","url":"https://raw.githubusercontent.com/connorac2013-tech/Espressif-O.S/main/firmware.bin","notes":"Settings import fixes, NAS drive in Import dialog, CORS fix"}
