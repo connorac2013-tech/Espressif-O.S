@@ -1,1 +1,1 @@
-{"version":"1.02.58","url":"https://raw.githubusercontent.com/connorac2013-tech/Espressif-O.S/main/firmware.bin","notes":"Settings import fixes, NAS drive in Import dialog, CORS fix"}
+{"version":"1.02.59","url":"https://raw.githubusercontent.com/connorac2013-tech/Espressif-O.S/main/firmware.bin","notes":"NAS works without a key (open access); import fixes"}
