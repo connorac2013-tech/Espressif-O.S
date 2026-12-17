@@ -1,1 +1,1 @@
-{"version":"1.02.55","url":"https://raw.githubusercontent.com/connorac2013-tech/Espressif-O.S/main/firmware.bin","notes":"Import/export settings: connect to a network drive from the file browser."}
+{"version":"1.02.56","url":"https://raw.githubusercontent.com/connorac2013-tech/Espressif-O.S/main/firmware.bin","notes":"Settings file now also carries wallpapers, accounts and account pictures; network drive option in Import/Export."}
