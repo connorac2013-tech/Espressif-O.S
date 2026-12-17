@@ -1,1 +1,1 @@
-{"version":"1.02.59","url":"https://raw.githubusercontent.com/connorac2013-tech/Espressif-O.S/main/firmware_c3.bin","notes":"NAS works without a key (open access); import fixes"}
+{"version":"1.02.60","url":"https://raw.githubusercontent.com/connorac2013-tech/Espressif-O.S/main/firmware_c3.bin","notes":"Import restores account pictures and wallpapers on boards without an SD card"}
