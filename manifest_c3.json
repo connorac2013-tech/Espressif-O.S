@@ -1,1 +1,1 @@
-{"version":"1.02.63","url":"https://raw.githubusercontent.com/connorac2013-tech/Espressif-O.S/main/firmware_c3.bin","notes":"Storage and network icons; Device Manager status badges"}
+{"version":"1.02.65","url":"https://raw.githubusercontent.com/connorac2013-tech/Espressif-O.S/main/firmware_c3.bin","notes":"Recycle Bin fallback: same drive, other local drives with room (C last); delete-permanently prompt when nothing fits"}
