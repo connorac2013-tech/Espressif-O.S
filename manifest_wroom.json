@@ -1,1 +1,1 @@
-{"version":"1.02.67","url":"https://raw.githubusercontent.com/connorac2013-tech/Espressif-O.S/main/firmware_wroom.bin","notes":"Recycle Bin icons (paper when full), Recycle Bin drive fallback, shutdown sound no longer overridden by notification"}
+{"version":"1.02.69","url":"https://raw.githubusercontent.com/connorac2013-tech/Espressif-O.S/main/firmware_wroom.bin","notes":"Flat taskbar to match the window frames; Wi-Fi hand-off to the updater; Recycle Bin icons and fallback; shutdown sound fix"}
