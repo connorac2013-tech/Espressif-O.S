@@ -1,1 +1,1 @@
-{"version":"1.02.69","url":"https://raw.githubusercontent.com/connorac2013-tech/Espressif-O.S/main/firmware_c3.bin","notes":"Flat taskbar to match the window frames; Wi-Fi hand-off to the updater; Recycle Bin icons and fallback; shutdown sound fix"}
+{"version": "1.02.71", "url": "https://raw.githubusercontent.com/connorac2013-tech/Espressif-O.S/main/firmware_c3.bin", "notes": "Mobile: windows can be dragged and resized by touch."}
