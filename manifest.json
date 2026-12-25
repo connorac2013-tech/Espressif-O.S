@@ -1,1 +1,1 @@
-{"version": "1.02.72", "url": "https://raw.githubusercontent.com/connorac2013-tech/Espressif-O.S/main/firmware.bin", "notes": "ipconfig lists IPv6 and IPv4 per adapter, including Ethernet when present."}
+{"version": "1.02.80", "url": "https://raw.githubusercontent.com/connorac2013-tech/Espressif-O.S/main/firmware.bin", "notes": "Sounds on device and browser with volume setting, separate Startup and Login sounds, SD stability fix, Wi-Fi switch on Ethernet boards."}
