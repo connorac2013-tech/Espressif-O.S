@@ -1,1 +1,1 @@
-{"version": "1.02.94", "url": "https://raw.githubusercontent.com/connorac2013-tech/Espressif-O.S/main/firmware_p4v3.bin", "notes": "USB webcam support with Camera and Gallery apps; restarts a stalled camera stream."}
+{"version": "1.02.95", "url": "https://raw.githubusercontent.com/connorac2013-tech/Espressif-O.S/main/firmware_p4v3.bin", "notes": "Update Center installs in the background and no longer hangs."}
