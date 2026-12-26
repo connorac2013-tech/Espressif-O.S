@@ -1,1 +1,1 @@
-{"version": "1.02.92", "url": "https://raw.githubusercontent.com/connorac2013-tech/Espressif-O.S/main/firmware_p4v3.bin", "notes": "USB webcam support. Camera app (rotate, shutter, record with camera mic) appears when a camera is present; Gallery appears once a photo or video is saved."}
+{"version": "1.02.94", "url": "https://raw.githubusercontent.com/connorac2013-tech/Espressif-O.S/main/firmware_p4v3.bin", "notes": "USB webcam support with Camera and Gallery apps; restarts a stalled camera stream."}
