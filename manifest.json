@@ -1,1 +1,1 @@
-{"version": "1.02.93", "url": "https://raw.githubusercontent.com/connorac2013-tech/Espressif-O.S/main/firmware.bin", "notes": "USB webcam and USB drive support on the 3.5-inch board; ribbon camera startup fix."}
+{"version": "1.02.94", "url": "https://raw.githubusercontent.com/connorac2013-tech/Espressif-O.S/main/firmware.bin", "notes": "Restarts a stalled USB camera stream."}
