@@ -1,1 +1,1 @@
-{"version": "1.02.90", "url": "https://raw.githubusercontent.com/connorac2013-tech/Espressif-O.S/main/firmware_p4v3.bin", "notes": "USB drive in Disk Management, named USB Drive, with an Eject button."}
+{"version": "1.02.92", "url": "https://raw.githubusercontent.com/connorac2013-tech/Espressif-O.S/main/firmware_p4v3.bin", "notes": "USB webcam support. Camera app (rotate, shutter, record with camera mic) appears when a camera is present; Gallery appears once a photo or video is saved."}
