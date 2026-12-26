@@ -1,1 +1,1 @@
-{"version": "1.02.95", "url": "https://raw.githubusercontent.com/connorac2013-tech/Espressif-O.S/main/firmware_p4v3.bin", "notes": "Update Center installs in the background and no longer hangs."}
+{"version": "1.02.97", "url": "https://raw.githubusercontent.com/connorac2013-tech/Espressif-O.S/main/firmware_p4v3.bin", "notes": "Background install, webcam freeze and corrupted picture fixed, video recording saves."}
