@@ -1,1 +1,1 @@
-{"version": "1.02.89", "url": "https://raw.githubusercontent.com/connorac2013-tech/Espressif-O.S/main/firmware_p4v3.bin", "notes": "USB drives now mount as G: (FAT32 and exFAT)."}
+{"version": "1.02.90", "url": "https://raw.githubusercontent.com/connorac2013-tech/Espressif-O.S/main/firmware_p4v3.bin", "notes": "USB drive in Disk Management, named USB Drive, with an Eject button."}
