@@ -1,1 +1,1 @@
-{"version": "1.02.89", "url": "https://raw.githubusercontent.com/connorac2013-tech/Espressif-O.S/main/firmware.bin", "notes": "Brings the 3.5-inch board up to date with the current release."}
+{"version": "1.02.92", "url": "https://raw.githubusercontent.com/connorac2013-tech/Espressif-O.S/main/firmware.bin", "notes": "Camera and Gallery apps (appear when a camera or saved media exists)."}
