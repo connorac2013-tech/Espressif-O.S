@@ -1,1 +1,1 @@
-{"version": "1.02.99", "url": "https://raw.githubusercontent.com/connorac2013-tech/Espressif-O.S/main/firmware_p4v3.bin", "notes": "Webcam microphone sends audio."}
+{"version": "1.03.00", "url": "https://raw.githubusercontent.com/connorac2013-tech/Espressif-O.S/main/firmware_p4v3.bin", "notes": "Device Manager shows a warning icon on unknown USB devices and names Espressif O.S."}
