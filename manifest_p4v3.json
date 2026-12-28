@@ -1,1 +1,1 @@
-{"version": "1.04.00", "url": "https://raw.githubusercontent.com/connorac2013-tech/Espressif-O.S/main/firmware_p4v3.bin", "notes": "Restore points and recovery menu. USB starts after the network."}
+{"version": "1.04.01", "url": "https://raw.githubusercontent.com/connorac2013-tech/Espressif-O.S/main/firmware_p4v3.bin", "notes": "Fixes the camera and microphone restarting by themselves (slow pictures, broken audio)."}
