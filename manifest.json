@@ -1,1 +1,1 @@
-{"version": "1.02.97", "url": "https://raw.githubusercontent.com/connorac2013-tech/Espressif-O.S/main/firmware.bin", "notes": "Background install, webcam freeze and corrupted picture fixed, video recording saves."}
+{"version": "1.05.04", "url": "https://raw.githubusercontent.com/connorac2013-tech/Espressif-O.S/main/firmware.bin", "notes": "Adds the USB Wi-Fi and Bluetooth dongle (ESP32-C6, C3 or S3). Close Task Manager and System Info before installing."}
