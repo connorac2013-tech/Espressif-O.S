@@ -10,9 +10,10 @@
 #include <esp_mac.h>
 #include <BLEDevice.h>
 #include <BLEScan.h>
+#include <Preferences.h>
 #include "esp_private/wifi.h"
 
-#define DONGLE_VERSION "1.0.0"
+#define DONGLE_VERSION "1.0.1"
 #if CONFIG_IDF_TARGET_ESP32C6
 #define CHIP_ID 13
 #elif CONFIG_IDF_TARGET_ESP32C3
@@ -38,6 +39,11 @@ static bool joining = false, wantLink = false, bleUp = false;
 static uint32_t lastHost = 0, lastJoin = 0;
 static uint8_t upC[3] = { 0, 0, 255 }, downC[3] = { 0, 255, 0 };
 static uint8_t ledBright = 40, ledOn = 1;
+// Some boards wire the RGB LED red-first instead of green-first (the ESP32-C6 boards this was tested on do).
+// The order is kept in flash so the error colour is right even before the P4 has been heard from.
+#define ORDER_DEFAULT (CHIP_ID == 13 ? 1 : 0)
+static uint8_t ledSwap = ORDER_DEFAULT;
+static Preferences store;
 static uint32_t upUntil = 0, downUntil = 0;
 static String bleList;
 static int bleSeen = 0;
@@ -154,6 +160,10 @@ static void handle(uint8_t type, uint8_t *p, int n) {
     }
     case H_LEDS:
       if (n >= 8) { memcpy(upC, p, 3); memcpy(downC, p + 3, 3); ledBright = p[6]; ledOn = p[7]; }
+      if (n >= 9) {
+        uint8_t w = p[8] > 1 ? ORDER_DEFAULT : p[8];
+        if (w != ledSwap) { ledSwap = w; store.putUChar("swap", w); }
+      }
       break;
     case H_SCAN:
       if (esp_wifi_scan_start(NULL, false) != ESP_OK) sendFrame(D_SCAN, NULL, 0);
@@ -210,7 +220,8 @@ static void led() {
     if (c) { r = c[0] * ledBright / 255; g = c[1] * ledBright / 255; b = c[2] * ledBright / 255; }
   }
   uint32_t v = ((uint32_t)r << 16) | (g << 8) | b;
-  if (v != shown) { shown = v; rgbLedWrite(RGB_BUILTIN, r, g, b); }
+  v |= (uint32_t)ledSwap << 24;
+  if (v != shown) { shown = v; rgbLedWrite(RGB_BUILTIN, ledSwap ? g : r, ledSwap ? r : g, b); }
 }
 
 void setup() {
@@ -220,6 +231,8 @@ void setup() {
   Serial.setTxTimeoutMs(50);
   rxQ = xQueueCreate(32, sizeof(Pkt));
   wifiStart();
+  store.begin("dongle");
+  ledSwap = store.getUChar("swap", ORDER_DEFAULT);
 }
 
 void loop() {
