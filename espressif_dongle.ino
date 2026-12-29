@@ -13,7 +13,7 @@
 #include <Preferences.h>
 #include "esp_private/wifi.h"
 
-#define DONGLE_VERSION "1.0.1"
+#define DONGLE_VERSION "1.0.2"
 #if CONFIG_IDF_TARGET_ESP32C6
 #define CHIP_ID 13
 #elif CONFIG_IDF_TARGET_ESP32C3
@@ -29,7 +29,7 @@
 
 // Frame on the wire: A5 5A type lenLo lenHi payload sum   (sum = type + lenLo + lenHi + payload bytes)
 enum { H_HELLO = 1, H_LEDS = 2, H_SCAN = 3, H_CONNECT = 4, H_DISCONNECT = 5, H_TX = 6, H_BLE = 7 };
-enum { D_HELLO = 0x81, D_SCAN = 0x83, D_STATE = 0x84, D_RX = 0x86, D_BLE = 0x87 };
+enum { D_HELLO = 0x81, D_SCAN = 0x83, D_STATE = 0x84, D_RX = 0x86, D_BLE = 0x87, D_SYS = 0x88 };
 #define MAX_PAYLOAD 1600
 
 struct Pkt { uint16_t len; uint8_t *data; };
@@ -205,6 +205,22 @@ static void readHost() {
   }
 }
 
+// ---- Chip temperature and CPU load, for Task Manager on the P4 ----------------------------------
+static void sendSys() {
+  static uint32_t lastAt = 0, lastIdle[2] = { 0, 0 };
+  uint32_t now = (uint32_t)esp_timer_get_time(), span = now - lastAt;
+  if (span < 2000000) return;
+  lastAt = now;
+  uint8_t p[4] = { (uint8_t)(int8_t)constrain((int)lroundf(temperatureRead()), -40, 125), portNUM_PROCESSORS, 0, 0 };
+  for (int i = 0; i < portNUM_PROCESSORS && i < 2; i++) {
+    uint32_t idle = ulTaskGetIdleRunTimeCounterForCore(i); // microseconds spent idle
+    int busy = 100 - (int)((uint64_t)(idle - lastIdle[i]) * 100 / span);
+    lastIdle[i] = idle;
+    p[2 + i] = constrain(busy, 0, 100);
+  }
+  if (lastHost && millis() - lastHost < 5000) sendFrame(D_SYS, p, sizeof(p));
+}
+
 // ---- LED ---------------------------------------------------------------------------------------
 static void led() {
   static uint32_t shown = 0xFFFFFFFF;
@@ -248,6 +264,7 @@ void loop() {
   if (stateDirty) { stateDirty = false; sendState(); }
   if (wantLink && !linked && !joining && millis() - lastJoin > 8000) { joining = true; lastJoin = millis(); esp_wifi_connect(); }
   if (joining && millis() - lastJoin > 15000) joining = false;
+  sendSys();
   led();
   delay(1);
 }
