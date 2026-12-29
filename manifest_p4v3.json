@@ -1,1 +1,1 @@
-{"version": "1.04.02", "url": "https://raw.githubusercontent.com/connorac2013-tech/Espressif-O.S/main/firmware_p4v3.bin", "notes": "Fixes camera and microphone restarting by themselves, and updates failing while Task Manager or System Info is open."}
+{"version": "1.05.01", "url": "https://raw.githubusercontent.com/connorac2013-tech/Espressif-O.S/main/firmware_p4v3.bin", "notes": "Adds the USB Wi-Fi and Bluetooth dongle: flash an ESP32-C6, C3 or S3 from the USB Dongle app and set its LED colours."}
