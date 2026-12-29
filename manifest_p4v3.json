@@ -1,1 +1,1 @@
-{"version": "1.04.01", "url": "https://raw.githubusercontent.com/connorac2013-tech/Espressif-O.S/main/firmware_p4v3.bin", "notes": "Fixes the camera and microphone restarting by themselves (slow pictures, broken audio)."}
+{"version": "1.04.02", "url": "https://raw.githubusercontent.com/connorac2013-tech/Espressif-O.S/main/firmware_p4v3.bin", "notes": "Fixes camera and microphone restarting by themselves, and updates failing while Task Manager or System Info is open."}
