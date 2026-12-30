@@ -1,1 +1,1 @@
-{"version": "1.05.11", "url": "https://raw.githubusercontent.com/connorac2013-tech/Espressif-O.S/main/firmware_p4v3.bin", "notes": "Secure connections use PSRAM, so update checks no longer run out of memory. The Recovery menu has its own sign-in. The Ethernet P4 restarts before installing."}
+{"version": "1.05.12", "url": "https://raw.githubusercontent.com/connorac2013-tech/Espressif-O.S/main/firmware_p4v3.bin", "notes": "Fixes the USB dongle turning red and staying red after one failed transfer."}
