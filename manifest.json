@@ -1,1 +1,1 @@
-{"version": "1.05.12", "url": "https://raw.githubusercontent.com/connorac2013-tech/Espressif-O.S/main/firmware.bin", "notes": "Fixes the USB dongle turning red and staying red after one failed transfer."}
+{"version": "1.05.13", "url": "https://raw.githubusercontent.com/connorac2013-tech/Espressif-O.S/main/firmware.bin", "notes": "New Media Player (video and audio), Control Panel in place of Settings, automatic update setting in Update Center, Windows 7 style Recovery page, fewer duplicate Camera folders."}
