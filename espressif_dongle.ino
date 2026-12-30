@@ -13,7 +13,7 @@
 #include <Preferences.h>
 #include "esp_private/wifi.h"
 
-#define DONGLE_VERSION "1.0.2"
+#define DONGLE_VERSION "1.0.3"
 #if CONFIG_IDF_TARGET_ESP32C6
 #define CHIP_ID 13
 #elif CONFIG_IDF_TARGET_ESP32C3
@@ -264,6 +264,15 @@ void loop() {
   if (stateDirty) { stateDirty = false; sendState(); }
   if (wantLink && !linked && !joining && millis() - lastJoin > 8000) { joining = true; lastJoin = millis(); esp_wifi_connect(); }
   if (joining && millis() - lastJoin > 15000) joining = false;
+  // A lost "disconnected" event must not leave the link looking up for good: ask the radio itself.
+  static uint32_t lastCheck = 0;
+  if (linked && millis() - lastCheck > 5000) {
+    lastCheck = millis();
+    wifi_ap_record_t now;
+    if (esp_wifi_sta_get_ap_info(&now) != ESP_OK) { esp_wifi_internal_reg_rxcb(WIFI_IF_STA, NULL); linked = false; joining = false; stateDirty = true; }
+  }
+  // The P4 says hello every second. If it was there and has been silent for 30 s, start over so USB comes back clean.
+  if (lastHost && millis() - lastHost > 30000) ESP.restart();
   sendSys();
   led();
   delay(1);
